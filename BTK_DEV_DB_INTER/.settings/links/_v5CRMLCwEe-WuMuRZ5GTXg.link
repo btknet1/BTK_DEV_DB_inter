@@ -1,0 +1,29 @@
+{
+  "itemId" : "_v5CRMLCwEe-WuMuRZ5GTXg",
+  "contextList" : [ {
+    "contextName" : "DEV",
+    "repoId" : "_tqXaMLCwEe-WuMuRZ5GTXg",
+    "parameterList" : [ {
+      "id" : "_tqqVKbCwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_login"
+    }, {
+      "id" : "_tqqVKrCwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_password"
+    }, {
+      "id" : "_tqqVK7CwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_server"
+    }, {
+      "id" : "_tqqVLLCwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_port"
+    }, {
+      "id" : "_tqqVLbCwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_service_name"
+    }, {
+      "id" : "_tqqVLrCwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_schema"
+    }, {
+      "id" : "_tqqVL7CwEe-WuMuRZ5GTXg",
+      "name" : "connexion_BTK_oracle_additionalParams"
+    } ]
+  } ]
+}

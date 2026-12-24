@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:FileExcelConnection Encoding="UTF-8" FilePath="C:/Users/abir_admin/Desktop/Ref Emp/old.xls" FirstLineCaption="true" HeaderValue="1" Server="Localhost 127.0.0.1" SheetName="Donn�es individuelles" UseHeader="true" dataPackage="_9Y1fAaduEfGWpc3RKS_x-g" decimalSeparator="'.'" firstColumn="1" id="_9Y038KduEfGWpc3RKS_x-g" name="Info_Employer" sheetList="Donn�es individuelles:w&#10;" thousandSeparator="','" xmi:id="_9Y1fAKduEfGWpc3RKS_x-g">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+    <sheetColumns>I</sheetColumns>
+    <sheetColumns>J</sheetColumns>
+    <sheetColumns>K</sheetColumns>
+    <sheetColumns>L</sheetColumns>
+    <sheetColumns>M</sheetColumns>
+    <sheetColumns>N</sheetColumns>
+    <sheetColumns>O</sheetColumns>
+    <sheetColumns>P</sheetColumns>
+    <sheetColumns>Q</sheetColumns>
+    <sheetColumns>R</sheetColumns>
+    <sheetColumns>S</sheetColumns>
+    <sheetColumns>T</sheetColumns>
+    <sheetColumns>U</sheetColumns>
+    <sheetColumns>V</sheetColumns>
+    <sheetColumns>W</sheetColumns>
+    <sheetColumns>X</sheetColumns>
+    <sheetColumns>Y</sheetColumns>
+    <sheetColumns>Z</sheetColumns>
+    <sheetColumns>AA</sheetColumns>
+    <sheetColumns>AB</sheetColumns>
+    <sheetColumns>AC</sheetColumns>
+    <sheetColumns>AD</sheetColumns>
+    <sheetColumns>AE</sheetColumns>
+    <sheetColumns>AF</sheetColumns>
+    <sheetColumns>AG</sheetColumns>
+    <sheetColumns>AH</sheetColumns>
+    <sheetColumns>AI</sheetColumns>
+    <sheetColumns>AJ</sheetColumns>
+    <sheetColumns>AK</sheetColumns>
+    <sheetColumns>AL</sheetColumns>
+    <sheetColumns>AM</sheetColumns>
+    <sheetColumns>AN</sheetColumns>
+    <sheetColumns>AO</sheetColumns>
+    <sheetColumns>AP</sheetColumns>
+    <sheetColumns>AQ</sheetColumns>
+    <sheetColumns>AR</sheetColumns>
+    <sheetColumns>AS</sheetColumns>
+    <sheetColumns>AT</sheetColumns>
+    <sheetColumns>AU</sheetColumns>
+    <sheetColumns>AV</sheetColumns>
+    <sheetColumns>AW</sheetColumns>
+    <sheetColumns>AX</sheetColumns>
+    <sheetColumns>AY</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile dataManager="_9Y1fAKduEfGWpc3RKS_x-g" name="default" xmi:id="_9Y1fAaduEfGWpc3RKS_x-g">
+    <ownedElement id="_JsOYsKduEfGWpc3RKS_x-g" label="metadata" xmi:id="_9Y1fAqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataTable">
+      <feature label="Nom" length="23" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fA6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Matricule" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fBKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Qualit" length="12" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fBaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Pr_nom" length="13" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fBqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Deuxi_me_pr_nom__COL" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fB6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Deuxi_me_pr_nom_2" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fCKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Nom_usuel" length="12" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fCaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Particules" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fCqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Alias" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fC6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Nom_de_naissance" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fDKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Ancien_nom_1" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fDaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Sexe" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fDqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Date_de_naissance" length="10" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Date" xmi:id="_9Y1fD6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Age__ann_es___date_du_jour" length="2" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_9Y1fEKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Age__mois___date_du_jour" length="2" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_9Y1fEaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Date_de_d_c_s" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fEqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Ville_de_naissance" length="12" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fE6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Comt" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fFKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Code_Pays_de_naissance" length="3" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fFaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Pays_de_naissance" length="10" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fFqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Num_ro_d_identification_en_France" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fF6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Code_PIN" length="6" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fGKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Nombre_de_personnes___charge" length="1" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_9Y1fGaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Nombre_de_personnes___charge1" length="1" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_9Y1fGqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Hauteur__pieds" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fG6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Hauteur__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fHKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fHaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Poids__livres" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fHqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Poids__kilo" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fH6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Pointure__U_S_A" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fIKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Pointure" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fIaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_de_chemise__std" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fIqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_de_veste__std" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fI6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_mains" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fJKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_de_pantalon__std" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fJaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_de_chapeau__std" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fJqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille_de_robe__std" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fJ6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Epaules__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fKKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Cou__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fKaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="T_te__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fKqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Taille__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fK6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Ceinture" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fLKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Tour_de_t_te" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fLaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Tour_de_cou" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fLqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Carrure" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fL6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Entrejambe__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fMKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Poitrine__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fMaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Manches__pouces" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fMqduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Entre_jambe" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fM6duEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Poitrine" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fNKduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Manche" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_9Y1fNaduEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_29f6e5ed-879a-4711-b332-9452973d5382"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>TtOmai+0Nt/rP5254JF3qH4NvMZrnUMZvdbiDUehDKqXdcHPl/DZqcLN9sagbGMxDf5CnY/N9iQv&#13;
+ks9KSQVDdw==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_60ed1dca-35c8-4674-a06f-a15b74045041"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>W4sBd0YI1Poo+ha8PCRsYcpMiMTt35w4pspSpanZKInvuKh4CRvhu0izotm+NI9WJ7PtbGm4f3bV&#13;
+ZN1KxuCDuA==</DigestValue></Reference></SignedInfo><SignatureValue>HX27mnBFrYkpfOQdn+NXjJuGZ+fbzG7b/q2RCwwl79kYW+h0DLV4+1TZKxT/boHKiH+Rinm3Ddbj&#13;
+/dSDdSWRamlJJFkP1Qj5/i5s2LYmHqfJPRKD6o0beEuTsrMhIUwrx2fZew+JZECHLDMYlzBCeC3M&#13;
+y0lMFGI+JgpNsVN6JWcJPEwTI79M9gG9lF8/JQkEpd0Kx+VxPPF4mjvmNgfhmjVm5WjGcnH8n69l&#13;
+hHwqdC297yfT82HIeLAVs7iN41eEh08NRNLDvFScdgvnvkYGEvlyM5+9eg+a3nguEd+NqB+CuclM&#13;
+qZsSFR6jwa7BGE0O1hWb7xT82u57zymdnQVK7Q==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_60ed1dca-35c8-4674-a06f-a15b74045041" Target="#_29f6e5ed-879a-4711-b332-9452973d5382"><Timestamp>2026-12-24 08:45:16</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

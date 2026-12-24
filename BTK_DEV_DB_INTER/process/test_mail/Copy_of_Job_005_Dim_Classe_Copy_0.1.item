@@ -1,0 +1,1051 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ProcessType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" defaultContext="Default" jobType="Standard" xmi:version="2.0">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" internalId="_ZU1FAPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_AdditionalParams" prompt="connection_BTKINTERM_AdditionalParams?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1FAfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Login" prompt="connection_BTKINTERM_Login?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTERMDWH"/>
+    <contextParameter comment="" internalId="_ZU1sEPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Password" prompt="connection_BTKINTERM_Password?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_Password" value="enc:system.encryption.key.v1:TnrpQkQgrwBCow4yVD8iQVistydlhJ3l3VIquuX2yefBeMXQZisglQ=="/>
+    <contextParameter comment="" internalId="_ZU1sEfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Port" prompt="connection_BTKINTERM_Port?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sEvieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Schema" prompt="connection_BTKINTERM_Schema?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sE_ieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Server" prompt="connection_BTKINTERM_Server?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="10.240.107.15"/>
+    <contextParameter comment="" internalId="_ZU1sFPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_ServiceName" prompt="connection_BTKINTERM_ServiceName?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTDWH.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU1sFfieEfGdSJmwYAbT1w" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sFvieEfGdSJmwYAbT1w" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_ZU1sF_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:1R7KTArtGRVKKbiYQ6P6BgVfjO6rzjrTQb8UbRZAVJdc89k6HQ=="/>
+    <contextParameter comment="" internalId="_ZU1sGPieEfGdSJmwYAbT1w" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sGfieEfGdSJmwYAbT1w" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sGvieEfGdSJmwYAbT1w" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU1sG_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU1sHPieEfGdSJmwYAbT1w" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sHfieEfGdSJmwYAbT1w" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_ZU1sHvieEfGdSJmwYAbT1w" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:qi3CSTdeEgm9MfMPTvFi23lCasdvSoyEpE0rYBfrUitXyWKQag=="/>
+    <contextParameter comment="" internalId="_ZU1sH_ieEfGdSJmwYAbT1w" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sIPieEfGdSJmwYAbT1w" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sIfieEfGdSJmwYAbT1w" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU1sIvieEfGdSJmwYAbT1w" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter comment="" internalId="_ZU1sI_ieEfGdSJmwYAbT1w" name="connection_BTKINTERM_AdditionalParams" prompt="connection_BTKINTERM_AdditionalParams?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sJPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Login" prompt="connection_BTKINTERM_Login?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTERMDWH"/>
+    <contextParameter comment="" internalId="_ZU1sJfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Password" prompt="connection_BTKINTERM_Password?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_Password" value="enc:system.encryption.key.v1:CNNP/VOMZEIjHae7ww9e1WALe8Kklo/TwcS6kcvFBM/Ae5z+5t15Lw=="/>
+    <contextParameter comment="" internalId="_ZU1sJvieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Port" prompt="connection_BTKINTERM_Port?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sJ_ieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Schema" prompt="connection_BTKINTERM_Schema?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sKPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Server" prompt="connection_BTKINTERM_Server?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="10.240.107.15"/>
+    <contextParameter comment="" internalId="_ZU1sKfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_ServiceName" prompt="connection_BTKINTERM_ServiceName?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTDWH.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU1sKvieEfGdSJmwYAbT1w" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sK_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_ZU1sLPieEfGdSJmwYAbT1w" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:1w1S7v7kgRYbZ2pDcIQph4xPPTHRhVHiSF0tcxCGdmKvOqnBJQ=="/>
+    <contextParameter comment="" internalId="_ZU1sLfieEfGdSJmwYAbT1w" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sLvieEfGdSJmwYAbT1w" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sL_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU1sMPieEfGdSJmwYAbT1w" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU1sMfieEfGdSJmwYAbT1w" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sMvieEfGdSJmwYAbT1w" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_ZU1sM_ieEfGdSJmwYAbT1w" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:vp7HQ8Iq/RTuKsuxNinY5wwFKswQyyOYbX7xoGE/uTawd+T7gg=="/>
+    <contextParameter comment="" internalId="_ZU1sNPieEfGdSJmwYAbT1w" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sNfieEfGdSJmwYAbT1w" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sNvieEfGdSJmwYAbT1w" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU1sN_ieEfGdSJmwYAbT1w" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="DEV">
+    <contextParameter comment="" internalId="_ZU1sOPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_AdditionalParams" prompt="connection_BTKINTERM_AdditionalParams?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU1sOfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Login" prompt="connection_BTKINTERM_Login?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTERMDWH"/>
+    <contextParameter comment="" internalId="_ZU1sOvieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Password" prompt="connection_BTKINTERM_Password?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_Password" value="enc:system.encryption.key.v1:72ssSjR4Tn7OggiUJNhX0iiIIvdLJdXmfOHBQOgKb4fS5Mjo5u4brQ=="/>
+    <contextParameter comment="" internalId="_ZU1sO_ieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Port" prompt="connection_BTKINTERM_Port?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU1sPPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Schema" prompt="connection_BTKINTERM_Schema?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU2TIPieEfGdSJmwYAbT1w" name="connection_BTKINTERM_Server" prompt="connection_BTKINTERM_Server?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="10.240.107.15"/>
+    <contextParameter comment="" internalId="_ZU2TIfieEfGdSJmwYAbT1w" name="connection_BTKINTERM_ServiceName" prompt="connection_BTKINTERM_ServiceName?" promptNeeded="false" repositoryContextId="_hnYjkPm5Ee-f-JKgbvE54Q" type="id_String" value="INTDWH.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU2TIvieEfGdSJmwYAbT1w" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU2TI_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_ZU2TJPieEfGdSJmwYAbT1w" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:8D5ZyvIjrVSh2cMw9W7fsc+cVCnF5wpmCYkYjcsOYzcd2Xst6g=="/>
+    <contextParameter comment="" internalId="_ZU2TJfieEfGdSJmwYAbT1w" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU2TJvieEfGdSJmwYAbT1w" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU2TJ_ieEfGdSJmwYAbT1w" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU2TKPieEfGdSJmwYAbT1w" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_ZU2TKfieEfGdSJmwYAbT1w" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU2TKvieEfGdSJmwYAbT1w" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_ZU2TK_ieEfGdSJmwYAbT1w" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:gLTT/qI8oKSbq6MVJJD8jj83rOvAu8HH0M7Fm2AXlCVUW4xazA=="/>
+    <contextParameter comment="" internalId="_ZU2TLPieEfGdSJmwYAbT1w" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_ZU2TLfieEfGdSJmwYAbT1w" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_ZU2TLvieEfGdSJmwYAbT1w" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_ZU2TL_ieEfGdSJmwYAbT1w" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" show="false" value="Info"/>
+    <elementParameter field="TEXT" name="JOB_RUN_VM_ARGUMENTS" show="false" value="{&quot;JOB_RUN_VM_ARGUMENTS&quot;:[&quot;-Xms1024m&quot;,&quot;-Xmx4096m&quot;,&quot;-Dfile.encoding=windows-1252&quot;]}"/>
+    <elementParameter field="CHECK" name="JOB_RUN_VM_ARGUMENTS_OPTION" show="false" value="true"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" show="false" value="0"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" show="false" value="840"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" show="false" value=""/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" show="false" value="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" show="false" value="enc:system.encryption.key.v1:sNGDAFC38ebdn2z6PL5P6jdnpmCetdDuPdw1Sp5D"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" show="false" value="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" show="false" value="&quot;C:/Program Files (x86)/Talend-Studio/studio/workspace/.metadata&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" show="false" value="&quot;stats_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" show="false" value="&quot;logs_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" show="false" value="&quot;meter_file.txt&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" show="false" value="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" show="false" value="JDBCOutput"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_12"/>
+    <elementParameter field="TEXT" name="URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DATASOURCE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:q0RSTIwZ+YZcoY9irwaG7z4C3EDC5MvOLNusUh6g"/>
+    <elementParameter field="FILE" name="DBFILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" show="false" value=""/>
+    <routinesParameter id="_7caJ0NmZEe-0mvTfMlFz8w" name="DynamicConcatenate_Fields"/>
+  </parameters>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="120" posY="-160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_2"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_3"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:asDfOSsw9XLdNQtAwbUVcF9JPf15iUBlWXrtNHoe"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#13;&#10;WITH BASE_DATA AS (&#13;&#10;    SELECT&#13;&#10;        CLI,&#13;&#10;        DATE_SITUATION,&#13;&#10;        CLASSE,&#13;&#10;&#13;&#10;        LAG(CLASSE) IGNORE NULLS OVER (&#13;&#10;            PARTITION BY CLI&#13;&#10;            ORDER BY DATE_SITUATION&#13;&#10;        ) AS PREVIOUS_CLASSE&#13;&#10;&#13;&#10;    FROM ENGAGEMENT_CLT&#13;&#10;),&#13;&#10;&#13;&#10;GROUPED_DATA AS (&#13;&#10;    SELECT&#13;&#10;        CLI,&#13;&#10;        DATE_SITUATION,&#13;&#10;        CLASSE,&#13;&#10;&#13;&#10;        SUM(&#13;&#10;            CASE&#13;&#10;                WHEN COALESCE(CLASSE, 99)&#13;&#10;                   &lt;&gt; COALESCE(PREVIOUS_CLASSE, 99)&#13;&#10;                THEN 1&#13;&#10;                ELSE 0&#13;&#10;            END&#13;&#10;        ) OVER (&#13;&#10;            PARTITION BY CLI&#13;&#10;            ORDER BY DATE_SITUATION&#13;&#10;        ) AS GROUPE&#13;&#10;&#13;&#10;    FROM BASE_DATA&#13;&#10;),&#13;&#10;&#13;&#10;AGG_DATA AS (&#13;&#10;    SELECT&#13;&#10;        CLI,&#13;&#10;        GROUPE,&#13;&#10;        CLASSE,&#13;&#10;&#13;&#10;        MIN(DATE_SITUATION + 1)&#13;&#10;            AS DATE_SITUATION_VALID_FROM,&#13;&#10;&#13;&#10;        MAX(ADD_MONTHS(DATE_SITUATION, 1))&#13;&#10;            AS DATE_SITUATION_VALID_TO&#13;&#10;&#13;&#10;    FROM GROUPED_DATA&#13;&#10;&#13;&#10;    GROUP BY&#13;&#10;        CLI,&#13;&#10;        GROUPE,&#13;&#10;        CLASSE&#13;&#10;),&#13;&#10;&#13;&#10;FINAL_DATA AS (&#13;&#10;    SELECT&#13;&#10;        CLI,&#13;&#10;        GROUPE,&#13;&#10;        CLASSE,&#13;&#10;        DATE_SITUATION_VALID_FROM,&#13;&#10;        DATE_SITUATION_VALID_TO,&#13;&#10;&#13;&#10;        MAX(GROUPE) OVER (&#13;&#10;            PARTITION BY CLI&#13;&#10;        ) AS MAX_GROUPE&#13;&#10;&#13;&#10;    FROM AGG_DATA&#13;&#10;)&#13;&#10;&#13;&#10;SELECT&#13;&#10;    CLI AS CODE_CLIENT,&#13;&#10;    DATE_SITUATION_VALID_FROM,&#13;&#10;    CASE&#13;&#10;        WHEN GROUPE = MAX_GROUPE THEN NULL&#13;&#10;        ELSE DATE_SITUATION_VALID_TO&#13;&#10;    END AS DATE_SITUATION_VALID_TO,&#13;&#10;&#13;&#10;    CLASSE AS CLASSE_RISQUE_FINALE&#13;&#10;&#13;&#10;FROM FINAL_DATA&#13;&#10;&#13;&#10;ORDER BY&#13;&#10;    CLI,&#13;&#10;    DATE_SITUATION_VALID_FROM&#13;&#10;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="true"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="true"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_FROM"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_TO"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE_RISQUE_FINALE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="TEMP_ENGAGEMENT_CLT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_2">
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tUniqRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="400" posY="-200">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tUniqRow_1"/>
+    <elementParameter field="TABLE" name="UNIQUE_KEY">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_CLIENT"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="true"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_FROM"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="true"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_TO"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="true"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE_RISQUE_FINALE"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="false"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="ONLY_ONCE_EACH_DUPLICATED_KEY" value="false"/>
+    <elementParameter field="CHECK" name="IS_VIRTUAL_COMPONENT" value="false"/>
+    <elementParameter field="OPENED_LIST" name="BUFFER_SIZE" show="false" value="M"/>
+    <elementParameter field="DIRECTORY" name="TEMP_DIRECTORY" show="false" value=""/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tUniqRow_1">
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="UNIQUE" name="UNIQUE">
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="DUPLICATE" name="DUPLICATE">
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="680" posY="-160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tMap_1"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_nmrwIPiVEfGdSJmwYAbT1w-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" show="false" value="true"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" show="false" value="0"/>
+    <elementParameter field="TEXT" name="JACCARD" show="false" value="0"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="Temp_ENGAGEMENT_CLT_X_SK_CLIENT">
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables minimized="true" name="Var" sizeState="INTERMEDIATE"/>
+      <outputTables name="Temp_ENGAGEMENT_CLT_X_SK_CLIENT" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="FromDim_BTK_CLIENT.SK_CLIENT " name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="Uniq_TEMP_ENGAGEMENT_CLT.CLASSE_RISQUE_FINALE " name="CLASSE_RISQUE_FINALE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="Uniq_TEMP_ENGAGEMENT_CLT.DATE_SITUATION_VALID_FROM " name="DATE_SITUATION_VALID_FROM" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="Uniq_TEMP_ENGAGEMENT_CLT.DATE_SITUATION_VALID_TO " name="DATE_SITUATION_VALID_TO" nullable="true" type="id_Date"/>
+      </outputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="Uniq_TEMP_ENGAGEMENT_CLT" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="CODE_CLIENT" nullable="true" type="id_String"/>
+        <mapperTableEntries name="DATE_SITUATION_VALID_FROM" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="DATE_SITUATION_VALID_TO" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="CLASSE_RISQUE_FINALE" nullable="true" type="id_Integer"/>
+      </inputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="FromDim_BTK_CLIENT" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="Uniq_TEMP_ENGAGEMENT_CLT.CODE_CLIENT " name="CODE_CLIENT" nullable="true" operator="=" type="id_String"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="640" posY="120">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_3"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:+THjuT5kp4fJ6etFCUrgVn5wXeSUj7jSgRyeczFc"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;BTK_DIM_AGENCE&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#13;&#10;SELECT&#13;&#10;SK_CLIENT,&#13;&#10;CODE_CLIENT&#13;&#10;FROM BTK_DIM_CLIENT&#13;&#10;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="false"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" show="false" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Dim_BTK_CLIENT&lt;br&gt;           INPUT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_3">
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tJavaRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1000" posY="-200">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tJavaRow_1"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="//Code généré selon les schémas d'entrée et de sortie&#13;&#10;output_row.SK_CLIENT = input_row.SK_CLIENT;&#13;&#10;output_row.DATE_SITUATION_VALID_FROM = input_row.DATE_SITUATION_VALID_FROM;&#13;&#10;output_row.DATE_SITUATION_VALID_TO = input_row.DATE_SITUATION_VALID_TO;&#13;&#10;output_row.CLASSE_RISQUE_FINALE = input_row.CLASSE_RISQUE_FINALE;&#10;output_row.ConcatenatedFields = DynamicConcatenate_Fields.getDynamicRow(input_row, input_row.getClass().getDeclaredFields(),&quot;|&quot;);&#13;&#10;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJavaRow_1">
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tAddCRCRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1240" posY="-40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tAddCRCRow_3"/>
+    <elementParameter field="TABLE" name="IMPLICATION">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE_RISQUE_FINALE"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_FROM"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_TO"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="USE_IN_CRC" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+    </elementParameter>
+    <elementParameter field="CLOSED_LIST" name="CRC_TYPE" value="crc32"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tAddCRCRow_3">
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="CRC" nullable="true" originalLength="-1" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="1520" posY="-40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tMap_2"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_nmrwIPiVEfGdSJmwYAbT1w-tMap_2-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" show="false" value="true"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" show="false" value="0"/>
+    <elementParameter field="TEXT" name="JACCARD" show="false" value="0"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out1">
+      <column comment="" key="true" length="-1" name="SK_CLASSE" nullable="false" originalLength="255" pattern="" precision="-1" sourceType="" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="4000" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="CRC" nullable="true" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="JOB_PID" nullable="true" originalLength="100" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties shellMaximized="true"/>
+      <varTables minimized="true" name="Var" sizeState="INTERMEDIATE"/>
+      <outputTables name="out1" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="Numeric.sequence(&quot;s1&quot;,1,1) " name="SK_CLASSE" type="id_Integer"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.SK_CLIENT " name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.CLASSE_RISQUE_FINALE " name="CLASSE_RISQUE_FINALE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.DATE_SITUATION_VALID_FROM " name="DATE_SITUATION_VALID_FROM" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.DATE_SITUATION_VALID_TO " name="DATE_SITUATION_VALID_TO" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.ConcatenatedFields " name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.CRC " name="CRC" nullable="true" type="id_Long"/>
+        <mapperTableEntries expression="this.pid" name="JOB_PID" nullable="true" type="id_String"/>
+      </outputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="FromTemp_ENGAGEMENT_CLT" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries name="CLASSE_RISQUE_FINALE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="DATE_SITUATION_VALID_FROM" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="DATE_SITUATION_VALID_TO" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries name="CRC" nullable="true" type="id_Long"/>
+      </inputTables>
+      <inputTables activateCondensedTool="true" innerJoin="true" lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="FromDim_BTK_CLASSE_RISQUE" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.SK_CLIENT " name="SK_CLIENT" nullable="true" operator="=" type="id_Integer"/>
+        <mapperTableEntries name="CLASSE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="FromTemp_ENGAGEMENT_CLT.DATE_SITUATION_VALID_FROM " name="VALID_FROM" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="" name="VALID_TO" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries name="CRC" nullable="true" type="id_Long"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="960" posY="-280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_4"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:Y8h35R9LF7e9T9V1fxjHm8F93xB0Fwly9IJ+vP9i"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;BTK_DIM_COMPTE&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT&#13;&#10;    SK_CLIENT,&#13;&#10;    CLASSE_RISQUE_FINALE AS CLASSE,&#13;&#10;    DATE_SITUATION_VALID_FROM AS VALID_FROM,&#13;&#10;    DATE_SITUATION_VALID_TO AS VALID_TO&#13;&#10;FROM BTK_DIM_CLASSE_RISQUE_v2&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="true"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_FROM"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_TO"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Dim_BTK_CLASSE_RISQUE&lt;br&gt;                 INPUT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_4">
+      <column comment="" defaultValue="" key="false" length="15" name="SK_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tJavaRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1240" posY="-280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tJavaRow_2"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="//Code généré selon les schémas d'entrée et de sortie&#13;&#10;output_row.SK_CLIENT = input_row.SK_CLIENT;&#13;&#10;output_row.CLASSE = input_row.CLASSE;&#13;&#10;output_row.VALID_FROM = input_row.VALID_FROM;&#13;&#10;output_row.VALID_TO = input_row.VALID_TO;&#13;&#10;output_row.ConcatenatedFields = DynamicConcatenate_Fields.getDynamicRow(input_row, input_row.getClass().getDeclaredFields(),&quot;|&quot;);"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJavaRow_2">
+      <column comment="" defaultValue="" key="false" length="15" name="SK_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tAddCRCRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1520" posY="-280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tAddCRCRow_2"/>
+    <elementParameter field="TABLE" name="IMPLICATION">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_FROM"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_TO"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="USE_IN_CRC" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+    </elementParameter>
+    <elementParameter field="CLOSED_LIST" name="CRC_TYPE" value="crc32"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tAddCRCRow_2">
+      <column comment="" defaultValue="" key="false" length="15" name="SK_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="CRC" nullable="true" originalLength="-1" precision="0" sourceType="NUMBER" type="id_Long" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tOracleOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1800" posY="-40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBOutput_2"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TABLESCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:cOBy/3svPoI89Fc94D4MmypybQsW9Pbwbs2YmqPu"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;BTK_DIM_CLASSE_RISQUE_v2&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="NONE"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="Warning : this component configuration will automatically generate a commit before data insert/update/delete"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_ALTERNATE_SCHEMA" value="false"/>
+    <elementParameter field="TEXT" name="ALTERNATE_SCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" show="false" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLASSE"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE_RISQUE_FINALE"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_FROM"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_SITUATION_VALID_TO"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="JOB_PID"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="CONVERT_COLUMN_TABLE_TO_UPPERCASE" value="false"/>
+    <elementParameter field="CHECK" name="CONTAIN_BLOB_FROM_OTHER_DB" value="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" show="false" value="true"/>
+    <elementParameter field="CHECK" name="USE_BATCH_AND_USE_CONN" value="true"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
+    <elementParameter field="CHECK" name="USE_TIMESTAMP_FOR_DATE_TYPE" value="true"/>
+    <elementParameter field="CHECK" name="TRIM_CHAR" value="true"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Dim_BTK_CLASSE_RISQUE_v2&lt;br&gt;                OUTPUT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_2">
+      <column comment="" key="true" length="255" name="SK_CLASSE" nullable="false" originalLength="255" pattern="" precision="-1" sourceType="" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="4000" name="ConcatenatedFields" nullable="true" originalLength="4000" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="19" name="CRC" nullable="true" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+      <column comment="" key="false" length="100" name="JOB_PID" nullable="true" originalLength="100" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" key="true" length="255" name="SK_CLASSE" nullable="false" originalLength="255" pattern="" precision="-1" sourceType="" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="CLASSE_RISQUE_FINALE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="DATE_SITUATION_VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="DATE_SITUATION_VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="4000" name="ConcatenatedFields" nullable="true" originalLength="4000" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="19" name="CRC" nullable="true" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+      <column comment="" key="false" length="100" name="JOB_PID" nullable="true" originalLength="100" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tPostjob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="600" posY="280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPostjob_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="-760">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="680" posY="-760">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_m2Nl4MN0Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkODS_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkODS_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkODS_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:JjmtjH3czF5yrcSIMq2OUuup8dHDUwOxEHiknQnofP3kYgmvQPbPleIMkLscaOxNuMgJWqHUkA8s44wFPK4="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:qTUjSMwimK53v1xQ3I3FCcVq1RUtlToSFoNl42Bp"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:C/jXfaNkJAVGjdVfA/Na3FXqqsdieckdC37Yr3Rl"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkODS_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkODS_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="840" posY="280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_1"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="LABEL" value="Close_BtkOdsConection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="920" posY="-760">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:Mtt+TzWOBEtGToGM8JSngI2201O/jMA8H0Zuw200Unr9k4sIrBZLJoFaeZjxCwWNFCDv6CufZMlMy0XekLM="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:oZGXNn/s44AKcDyzFlvO5sdMhqoJJUXCjuSEQf6j"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:7+8sCUSRPDcJr0V7imctXzZlRVBIGp9TXIPQWpX8"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkDWH_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1080" posY="280">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_2"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="TEXT" name="LABEL" value="Close_BtkDwhConection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1200" posY="-760">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_3"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_diOhgPm4Ee-f-JKgbvE54Q"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BTKINTERM_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BTKINTERM_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BTKINTERM_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BTKINTERM_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BTKINTERM_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BTKINTERM_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BTKINTERM_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:nI+E+mtXxNKWmxwZl/N5EMoWMKJZCB2AUz+GosCfBPwxxE6HbILvtU4kvNmD5F+K2+k4mV2y/T7wTvw0U6K4mtk="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:2L3xcsGvyIVcXUY7efUDnWroE/REkLoHpoLUclFU"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:1JnUqG3n1MKaKg5fjVNEl1q98m34fq9JtNYfO5Yh"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BTKINTERM_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Btk_Interm_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1800" posY="120">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBOutput_1"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TABLESCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:xAYwO+ZwDpqqHARYjQ7V9MWpA7QYwtlEr1wPPriA"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;BTK_DIM_CLASSE_RISQUE_v2&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="NONE"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="Warning : this component configuration will automatically generate a commit before data insert/update/delete"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="UPDATE"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_ALTERNATE_SCHEMA" value="false"/>
+    <elementParameter field="TEXT" name="ALTERNATE_SCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" show="false" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="true"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="UPDATE_KEY" value="true"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="false"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLASSE"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_FROM"/>
+      <elementValue elementRef="UPDATE_KEY" value="true"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="false"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALID_TO"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CREATED_AT"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="false"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MODIFIED_AT"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="JOB_PID"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="CONVERT_COLUMN_TABLE_TO_UPPERCASE" value="false"/>
+    <elementParameter field="CHECK" name="CONTAIN_BLOB_FROM_OTHER_DB" value="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" show="false" value="true"/>
+    <elementParameter field="CHECK" name="USE_BATCH_AND_USE_CONN" value="true"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
+    <elementParameter field="CHECK" name="USE_TIMESTAMP_FOR_DATE_TYPE" value="true"/>
+    <elementParameter field="CHECK" name="TRIM_CHAR" value="true"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Dim_BTK_CLASSE_RISQUE_v2&lt;br&gt;                OUTPUT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_1">
+      <column comment="" defaultValue="" key="false" length="15" name="SK_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="CREATED_AT" nullable="true" originalLength="20" pattern="&quot;dd/MM/yyyy HH:mm:ss&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="MODIFIED_AT" nullable="true" originalLength="20" pattern="&quot;dd/MM/yyyy HH:mm:ss&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="JOB_PID" nullable="true" originalLength="20" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" defaultValue="" key="false" length="15" name="SK_CLIENT" nullable="true" originalLength="15" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="1" name="CLASSE" nullable="true" originalLength="1" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_FROM" nullable="true" originalLength="10" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="VALID_TO" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="CREATED_AT" nullable="true" originalLength="20" pattern="&quot;dd/MM/yyyy HH:mm:ss&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="MODIFIED_AT" nullable="true" originalLength="20" pattern="&quot;dd/MM/yyyy HH:mm:ss&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="JOB_PID" nullable="true" originalLength="20" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <connection connectorName="FLOW" label="TEMP_ENGAGEMENT_CLT" lineStyle="0" metaname="tDBInput_2" offsetLabelX="0" offsetLabelY="0" source="tDBInput_2" target="tUniqRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="TEMP_ENGAGEMENT_CLT"/>
+  </connection>
+  <connection connectorName="UNIQUE" label="Uniq_TEMP_ENGAGEMENT_CLT" lineStyle="0" metaname="UNIQUE" offsetLabelX="0" offsetLabelY="0" source="tUniqRow_1" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="Uniq_TEMP_ENGAGEMENT_CLT"/>
+  </connection>
+  <connection connectorName="FLOW" label="Temp_ENGAGEMENT_CLT_X_SK_CLIENT" lineStyle="0" metaname="Temp_ENGAGEMENT_CLT_X_SK_CLIENT" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tJavaRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="Temp_ENGAGEMENT_CLT_X_SK_CLIENT"/>
+  </connection>
+  <connection connectorName="FLOW" label="FromDim_BTK_CLIENT" lineStyle="8" metaname="tDBInput_3" offsetLabelX="0" offsetLabelY="0" source="tDBInput_3" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="FromDim_BTK_CLIENT"/>
+  </connection>
+  <connection connectorName="FLOW" label="SRC_Temp_ENGAGEMENT_CLT" lineStyle="0" metaname="tJavaRow_1" offsetLabelX="0" offsetLabelY="0" source="tJavaRow_1" target="tAddCRCRow_3">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="SRC_Temp_ENGAGEMENT_CLT"/>
+  </connection>
+  <connection connectorName="FLOW" label="FromTemp_ENGAGEMENT_CLT" lineStyle="0" metaname="tAddCRCRow_3" offsetLabelX="0" offsetLabelY="0" source="tAddCRCRow_3" target="tMap_2">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="FromTemp_ENGAGEMENT_CLT"/>
+  </connection>
+  <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" source="tMap_2" target="tDBOutput_2">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="SK_CLASSE"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="out1"/>
+  </connection>
+  <connection connectorName="FLOW" label="Dim_BTK_CLASSE_RISQUE" lineStyle="0" metaname="tDBInput_4" offsetLabelX="0" offsetLabelY="0" source="tDBInput_4" target="tJavaRow_2">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="Dim_BTK_CLASSE_RISQUE"/>
+  </connection>
+  <connection connectorName="FLOW" label="SRC_Dim_BTK_CLASSE_RISQUE" lineStyle="0" metaname="tJavaRow_2" offsetLabelX="0" offsetLabelY="0" source="tJavaRow_2" target="tAddCRCRow_2">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="SRC_Dim_BTK_CLASSE_RISQUE"/>
+  </connection>
+  <connection connectorName="FLOW" label="FromDim_BTK_CLASSE_RISQUE" lineStyle="8" metaname="tAddCRCRow_2" offsetLabelX="0" offsetLabelY="0" source="tAddCRCRow_2" target="tMap_2">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="FromDim_BTK_CLASSE_RISQUE"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPostjob_1" offsetLabelX="0" offsetLabelY="0" source="tPostjob_1" target="tDBClose_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk1"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tDBConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk2"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBConnection_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk4"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBClose_1" offsetLabelX="0" offsetLabelY="0" source="tDBClose_1" target="tDBClose_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk5"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_2" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_2" target="tDBConnection_3">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnSubjobOk2"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" show="false" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPostjob_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="COLLAPSED" show="false" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" show="false" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_3"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBOutput_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_f75755c4-0450-42bc-88fb-6e81c1fc57e3"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>4oyxs7slYxIbW8kAnovb74v24GqCBReKrp9F/jJMBmKd11/4wYpLUreNqJYnKooqhYJE9+CBQToI&#13;
+4ibXbekJVw==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_802ea0a7-8e46-40a9-a942-8375cea79748"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>84xkvm4W+XPmUpCQ0EAUNKm5K7PVOP+pcNnO0lBu+pkxrPxcWqP1nwTtDhq/NL5xmJFS4Icl/+wU&#13;
+YdDcK1/A0w==</DigestValue></Reference></SignedInfo><SignatureValue>dQjn5+aSmHc4CdiF+YL9HFzNt5NxHMqbhQ+FVa25fBmdQIcoGoftQVTbbHOkQyHxMnkC983ggEkh&#13;
+Od8QxbF2YxB4mAz+wi7FttGw4xx08/hPxZlwZAYn8AVtIg1T58u1loRL59bODJVYKHHFKwNi0PP4&#13;
+/yeagvIhU3mAT7XG1EgbHiKOFIRER0omDARBmzAmUpLaqkzVpF9IaJFrjTdsoiVBeRhdgt8AePQ1&#13;
+Wgf9YS3DXbSNvDG4aqM8369Uhn6Eyx0IqIBjGb8Wi367/iv/HaBNWNnbRTUTuZ5WFMZgxhyJ8DLD&#13;
+MZY5KPNf6//1vlcTc3IwTBwPdf3CkGa6gH1uGQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_802ea0a7-8e46-40a9-a942-8375cea79748" Target="#_f75755c4-0450-42bc-88fb-6e81c1fc57e3"><Timestamp>2026-12-24 08:45:13</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ProcessType>

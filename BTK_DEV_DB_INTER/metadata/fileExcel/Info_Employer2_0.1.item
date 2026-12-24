@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:FileExcelConnection Encoding="UTF-8" FilePath="C:/Users/abir_admin/Desktop/Ref Emp/HRA-Données_individuelles-ASW00702 (13).xls" FirstLineCaption="true" HeaderValue="1" Server="Localhost 127.0.0.1" SheetName="1.3 Situation familiale" UseHeader="true" dataPackage="_JAErEadzEfGWpc3RKS_x-g" decimalSeparator="'.'" firstColumn="1" name="Info_Employer2" sheetList="1.3 Situation familiale:w&#10;" thousandSeparator="','" xmi:id="_JAErEKdzEfGWpc3RKS_x-g">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile dataManager="_JAErEKdzEfGWpc3RKS_x-g" name="default" xmi:id="_JAErEadzEfGWpc3RKS_x-g">
+    <ownedElement id="_9Xuu8KdyEfGWpc3RKS_x-g" label="metadata" xmi:id="_JAErEqdzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataTable">
+      <feature label="Nom" length="23" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_JAErE6dzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Matricule" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_JAErFKdzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Situation_familiale" length="11" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_JAErFadzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Date_d_effet" length="10" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Date" xmi:id="_JAErFqdzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Chef_de_famille" length="1" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_JAErF6dzEfGWpc3RKS_x-g" xsi:type="TalendMetadata:MetadataColumn"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_2348b270-a799-4d5e-8c8f-5ccdb4f122cc"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>WP9SbPDpDookjWjiwlEZFbO4jzOxTyF+wbGXZtB+7s4eLW/KjnHMtfYPGs7LiCCsCZlTFSMdKIla&#13;
+582zvjKHBQ==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_861b4517-b95c-4786-b4af-55a22d3fd9e2"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>ZdXd7xT3NnDcVHrlwXi0NQsB0u4KSEEP8b4To15KFibqY+fs3RqC4j9jpQNtlCYv9wrxGmPJbex/&#13;
+NE9+F9z+6Q==</DigestValue></Reference></SignedInfo><SignatureValue>WVXbP0PrjGJlvzxBcBv4b6jYhD3q8UMUYxbT/e8381S0a4jAqeCuEA/O3iMxk2DUzS2SOFRgteCE&#13;
+o3arTMu9BtntbitpPOcs6MsTdzk4/EhHYJZX2e7znE1yZF1/LzibVsWSbX2Rqm1MxRvrt8CNR8/f&#13;
+p+iY5m8XDslJbdRkTanIlAv2APpZ0+/gbdL7ALaD9wiIJbXHlXdA9p0P1KQItjrQH5nb0efJrtVY&#13;
+kD8wzQIC8Vr2lBsI6uiZbqdt6N+LUPIwWJuC965F3KHICltFgZI3fDVFjLY//r6kDbCLcjk16xZ0&#13;
+rdYxm3pBVPDPZ/xEe++o9w+xB7sEm6/bL7zkxw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_861b4517-b95c-4786-b4af-55a22d3fd9e2" Target="#_2348b270-a799-4d5e-8c8f-5ccdb4f122cc"><Timestamp>2026-12-24 08:45:16</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

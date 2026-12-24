@@ -1,0 +1,26 @@
+package routines;
+import java.util.List;
+import java.util.ArrayList;
+
+
+
+public class SPC {
+
+	public static List<String[]> splitIntoRows(String names, String ages, String cities) {
+	    List<String[]> result = new ArrayList<>();
+
+	    String[] nameArray = names != null ? names.split(";") : new String[0];
+	    String[] ageArray = ages != null ? ages.split(";") : new String[0];
+	    String[] cityArray = cities != null ? cities.split(";") : new String[0];
+
+	    if (nameArray.length != ageArray.length || nameArray.length != cityArray.length) {
+	        throw new RuntimeException("Mismatched array lengths");
+	    }
+
+	    for (int i = 0; i < nameArray.length; i++) {
+	        result.add(new String[] { nameArray[i], ageArray[i], cityArray[i] });
+	    }
+
+	    return result;
+	}
+}

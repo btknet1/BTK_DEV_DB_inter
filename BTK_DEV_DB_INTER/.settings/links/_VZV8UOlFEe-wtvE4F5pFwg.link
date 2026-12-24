@@ -1,0 +1,154 @@
+{
+  "itemId" : "_VZV8UOlFEe-wtvE4F5pFwg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_bYnEscN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_bYnEssN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_bYnEs8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_bYnEtMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_bYnEtcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_bYnEtsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_bYnEt8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOyxMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOywsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOyx8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    }, {
+      "id" : "_2EOyw8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOyxsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOywcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOyxcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qqcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qqsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qq8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qrMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qrcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_py_qrsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qr8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOy1MN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOy0sN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOy18N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    }, {
+      "id" : "_2EOy08N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOy1sN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOy0cN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOy1cN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qocN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qosN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qo8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qpMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qpcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_py_qpsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qp8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOyzMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOyysN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOyz8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    }, {
+      "id" : "_2EOyy8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOyzsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOyycN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOyzcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    } ]
+  } ]
+}

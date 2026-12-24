@@ -1,0 +1,29 @@
+{
+  "itemId" : "_m2Nl4MN0Ee-SIsx_MMkrZA",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_bYnEscN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_bYnEssN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_bYnEs8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_bYnEtMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_bYnEtcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_bYnEtsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_bYnEt8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  } ]
+}

@@ -1,0 +1,28 @@
+package routines;
+import java.util.List;
+import java.util.ArrayList;
+
+public class MemoryStore {
+
+
+
+	    private static List<String[]> rows = new ArrayList<>();
+
+	    public static void reset() {
+	        rows.clear();
+	    }
+
+	    public static void addRow(String name, String age, String city) {
+	        rows.add(new String[] { name, age, city });
+	    }
+
+	    public static List<String[]> getRows() {
+	        return rows;
+	    }
+
+	    public static boolean hasRows() {
+	        return !rows.isEmpty();
+	    }
+	
+
+}

@@ -1,0 +1,23 @@
+{
+  "itemId" : "_LK8O0JOeEe6W3vRfcn-Zcw",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_yMtPoJOdEe6W3vRfcn-Zcw",
+    "parameterList" : [ {
+      "id" : "_mUOU8XJPEe6OdpSFjFySJw",
+      "name" : "connection_ADWODS_Login"
+    }, {
+      "id" : "_mUOU8nJPEe6OdpSFjFySJw",
+      "name" : "connection_ADWODS_Password"
+    }, {
+      "id" : "_mUOU83JPEe6OdpSFjFySJw",
+      "name" : "connection_ADWODS_Server"
+    }, {
+      "id" : "_mUOU9HJPEe6OdpSFjFySJw",
+      "name" : "connection_ADWODS_AdditionalParameters"
+    }, {
+      "id" : "_mUOU9XJPEe6OdpSFjFySJw",
+      "name" : "connection_ADWODS_Schema"
+    } ]
+  } ]
+}

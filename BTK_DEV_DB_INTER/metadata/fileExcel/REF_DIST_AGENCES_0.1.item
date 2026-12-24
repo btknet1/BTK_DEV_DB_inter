@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:FileExcelConnection Encoding="UTF-8" FilePath="E:/BTK/EXCEL_FILES/Agences BTK.xlsx" FirstLineCaption="true" HeaderValue="1" Server="Localhost 127.0.0.1" SheetName="Feuil2" UseHeader="true" dataPackage="_0bWpAQiYEfC0G4DkE0rOSQ" decimalSeparator="'.'" firstColumn="1" name="REF_DIST_AGENCES" selectAllSheets="true" sheetList="Feuil2:w&#10;" thousandSeparator="','" xmi:id="_0bWpAAiYEfC0G4DkE0rOSQ">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile dataManager="_0bWpAAiYEfC0G4DkE0rOSQ" name="default" xmi:id="_0bWpAQiYEfC0G4DkE0rOSQ">
+    <ownedElement id="_bLZAoAiYEfC0G4DkE0rOSQ" label="metadata" xmi:id="_0bWpAgiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataTable">
+      <feature label="Code" length="5" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpAwiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Agence" length="50" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpBAiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Adresse" length="255" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpBQiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Code_Postal" length="10" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpBgiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="District" length="50" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpBwiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Latitude_Longitude" length="50" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpCAiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Latitude" length="20" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpCQiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="Longitude" length="20" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_0bWpCgiYEfC0G4DkE0rOSQ" xsi:type="TalendMetadata:MetadataColumn"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_10706415-64e5-4c84-b844-7487790ed235"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>g7t1oQixBa5Rvhss6H6Gb6QxTYkCh90xCw0bXsNGNwA+zXB2GTClZfmB3yGxbr67q7Vwg7ecViOx&#13;
+5EiedbP2ZQ==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_bdceda7c-3239-4168-9f70-6f02568cfd9b"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>rpImukqjIi8gz/Alaa/uTghQ1ld/pO3LntXTG5tc19kTdFNMkCUHm7PwVALa2hT/Xm7sjXBvHeUb&#13;
+pZCLdgkP7Q==</DigestValue></Reference></SignedInfo><SignatureValue>aky4hekLt+nugLUsVxRypRIaR5as5+zDaR13TagkM9ZVIJlxv5J9wpC/oaFbBQqyIuROdSBfHC4d&#13;
+cCGIWSUpPr4xIed0vHwK3KPk/s3unQEavl1lYl90K8w1S1YoP6P/q4SqiOugK6LB/4eFwnVOQOur&#13;
+AyXCj1I3duW/ZAa3OY0ZowIRk0rL0Rxh0EBylnG3qESnFuwX5EGJdjspxIfXvI2UXBQxU0kD2BQg&#13;
+GSX6loTnlgwbSRyJ+fIQDS8426HtFLydOxs6VMNMBRstCRNnCJ9C0u1o1Ck9ZRExyjSE9v95ms4A&#13;
+8YYWoANO3eIJeoHsxaZjGO1GBhnVSxJUdZfXPw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_bdceda7c-3239-4168-9f70-6f02568cfd9b" Target="#_10706415-64e5-4c84-b844-7487790ed235"><Timestamp>2026-12-24 08:45:17</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore" xmi:version="2.0">
+  <model:JobletProcess defaultContext="Default" jobType="Standard">
+    <context confirmationNeeded="false" hide="false" name="Default">
+      <contextParameter comment="" internalId="_ZWPGIEPnEfGJKfNZnYvq4w" name="YearOffset" prompt="YearOffset?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="0"/>
+      <contextParameter comment="" internalId="_2lt4EEPnEfGJKfNZnYvq4w" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+      <contextParameter comment="" internalId="_2lt4EUPnEfGJKfNZnYvq4w" name="ParamFile" prompt="ParamFile?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="Table de paramétrage.txt"/>
+      <contextParameter comment="" internalId="_2lt4EkPnEfGJKfNZnYvq4w" name="ParamFolder" prompt="ParamFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/"/>
+      <contextParameter comment="" internalId="_2lt4E0PnEfGJKfNZnYvq4w" name="QueriesFolder" prompt="QueriesFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/queries"/>
+      <contextParameter comment="" internalId="_2lt4FEPnEfGJKfNZnYvq4w" name="QueriesFolderTypeLoad" prompt="QueriesFolderTypeLoad?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+    </context>
+    <context confirmationNeeded="false" hide="false" name="DEV">
+      <contextParameter comment="" internalId="_ZWPGIEPnEfGJKfNZnYvq4w" name="YearOffset" prompt="YearOffset?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="0"/>
+      <contextParameter comment="" internalId="_2lt4FUPnEfGJKfNZnYvq4w" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+      <contextParameter comment="" internalId="_2lt4FkPnEfGJKfNZnYvq4w" name="ParamFile" prompt="ParamFile?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="Table de paramétrage.txt"/>
+      <contextParameter comment="" internalId="_2lt4F0PnEfGJKfNZnYvq4w" name="ParamFolder" prompt="ParamFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/"/>
+      <contextParameter comment="" internalId="_2lt4GEPnEfGJKfNZnYvq4w" name="QueriesFolder" prompt="QueriesFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/queries"/>
+      <contextParameter comment="" internalId="_2lt4GUPnEfGJKfNZnYvq4w" name="QueriesFolderTypeLoad" prompt="QueriesFolderTypeLoad?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+    </context>
+    <context confirmationNeeded="false" hide="false" name="PROD">
+      <contextParameter comment="" internalId="_ZWPGIEPnEfGJKfNZnYvq4w" name="YearOffset" prompt="YearOffset?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="0"/>
+      <contextParameter comment="" internalId="_2lt4GkPnEfGJKfNZnYvq4w" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+      <contextParameter comment="" internalId="_2lt4G0PnEfGJKfNZnYvq4w" name="ParamFile" prompt="ParamFile?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="Table de paramétrage.txt"/>
+      <contextParameter comment="" internalId="_2lt4HEPnEfGJKfNZnYvq4w" name="ParamFolder" prompt="ParamFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/"/>
+      <contextParameter comment="" internalId="_2lt4HUPnEfGJKfNZnYvq4w" name="QueriesFolder" prompt="QueriesFolder?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value="E:/BTK/queries"/>
+      <contextParameter comment="" internalId="_2lt4HkPnEfGJKfNZnYvq4w" name="QueriesFolderTypeLoad" prompt="QueriesFolderTypeLoad?" promptNeeded="false" repositoryContextId="_msFV4HfiEe6sxNeOCipEIA" type="id_String" value=""/>
+    </context>
+    <parameters>
+      <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" show="false" value="Info"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" show="false" value="0"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" show="false" value="0"/>
+      <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_USERNAME" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_GROUP" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_KEY_TAB" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" show="false" value=""/>
+      <elementParameter field="TEXT" name="OOZIE_END_POINT" show="false" value=""/>
+      <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" show="false" value="false"/>
+      <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" show="false" value="false"/>
+      <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" show="false" value="false"/>
+      <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" show="false" value="25000"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true"/>
+      <elementParameter field="ICON_SELECTION" name="ICONSELECTION" value=""/>
+      <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" show="false" value="false"/>
+      <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+      <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+      <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" show="false" value="&quot;C:/Program Files (x86)/Talend-Studio/studio/workspace/in.csv&quot;"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" show="false" value="&quot;;&quot;"/>
+      <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" show="false" value="false"/>
+      <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" show="false" value="ISO-8859-15"/>
+      <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+      <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" show="false" value=""/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" show="false" value="ORACLE_12"/>
+      <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+      <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" show="false" value="enc:system.encryption.key.v1:HmJ22TXR9rFjvuwb8+6L9r9Hb6WW4EesNRnSOxaD"/>
+      <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+      <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" show="false" value="Warning"/>
+      <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" show="false" value="Warning"/>
+      <elementParameter field="CHECK" name="PRINT_OPERATIONS" show="false" value="false"/>
+      <elementParameter field="CHECK" name="DISABLE_ERROR" show="false" value="false"/>
+      <elementParameter field="CHECK" name="DISABLE_WARNINGS" show="false" value="true"/>
+      <elementParameter field="CHECK" name="DISABLE_INFO" show="false" value="true"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" show="false" value=""/>
+      <elementParameter field="CHECK" name="HEADER_ENABLED" show="false" value="false"/>
+      <elementParameter field="TEXT" name="HEADER_LIBRARY" show="false" value=""/>
+      <elementParameter field="TEXT" name="HEADER_CODE" show="false" value=""/>
+      <elementParameter field="TEXT" name="HEADER_IMPORT" show="false" value=""/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" show="false" value=""/>
+      <elementParameter field="CHECK" name="FOOTER_ENABLED" show="false" value="false"/>
+      <elementParameter field="TEXT" name="FOOTER_LIBRARY" show="false" value=""/>
+      <elementParameter field="TEXT" name="FOOTER_CODE" show="false" value=""/>
+      <elementParameter field="TEXT" name="FOOTER_IMPORT" show="false" value=""/>
+      <routinesParameter id="_dZFF8KU1EfC-k5ujX8wh0g" name="DateUtils"/>
+    </parameters>
+    <node componentName="tJavaFlex" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="400" posY="240">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tJavaFlex_2"/>
+      <elementParameter field="CHECK" name="DATA_AUTO_PROPAGATE" value="true"/>
+      <elementParameter field="MEMO_JAVA" name="CODE_START" value="// start part of your Java code&#10;java.util.List&lt;DateUtils.DateDTO&gt; dtoList = DateUtils.getLastDaysOfMonthsDTO(&#10;    TalendDate.addDate(DateUtils.getFirstDayOfCurrentYear(&quot;dd/MM/yyyy&quot;),-context.YearOffset,&quot;yyyy&quot;),&#10;    TalendDate.getCurrentDate(),&#10;    &quot;dd/MM/yyyy&quot;&#10;);&#10;globalMap.put(&quot;myList&quot;, dtoList);&#10;Object obj = globalMap.get(&quot;myList&quot;);&#10;if (obj instanceof java.util.List) {&#10;    java.util.List&lt;DateUtils.DateDTO&gt; list = (java.util.List&lt;DateUtils.DateDTO&gt;) obj;&#10;&#10;    // Print size and contents of the list for debugging&#10;    System.out.println(&quot;List size: &quot; + list.size());&#10; for (DateUtils.DateDTO d : list) {&#10;        // Print each date in the list&#10;    "/>
+      <elementParameter field="MEMO_JAVA" name="CODE_MAIN" value="// here is the main part of the component,&#10;// a piece of code executed in the row&#10;// loop&#10;&#10;output_row.dateVal = d.dateStr;&#10;// Retrieve the List&lt;DateDTO&gt; from globalMap&#10;/*&#10;Object obj = globalMap.get(&quot;myList&quot;);&#10;if (obj instanceof java.util.List) {&#10;    java.util.List&lt;DateUtils.DateDTO&gt; list = (java.util.List&lt;DateUtils.DateDTO&gt;) obj;&#10;&#10;    // Print size and contents of the list for debugging&#10;    System.out.println(&quot;List size: &quot; + list.size());&#10;    for (DateUtils.DateDTO d : list) {&#10;        System.out.println(&quot;Date in list: &quot; + d.dateStr);  // Print each date in the list&#10;    }&#10;    &#10;    // Iterate over the list and emit a row for each item&#10;    for (DateUtils.DateDTO d : list) {&#10;       output_row.dateVal = TalendDate.parseDate(&quot;dd/MM/yyyy&quot;, d.dateStr);&#10; }&#10;}&#10;*/"/>
+      <elementParameter field="MEMO_JAVA" name="CODE_END" value="// end of the component, outside/closing the loop&#10;}&#10;}"/>
+      <elementParameter field="CHECK" name="Version_V2_0" show="false" value="false"/>
+      <elementParameter field="CHECK" name="Version_V3_2" show="false" value="false"/>
+      <elementParameter field="CHECK" name="Version_V4.0" show="false" value="true"/>
+      <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" name="tJavaFlex_2">
+        <column comment="" key="false" length="-1" name="dateVal" nullable="true" originalLength="-1" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+    </node>
+    <connection connectorName="FLOW" label="row14" lineStyle="0" metaname="tJavaFlex_2" offsetLabelX="0" offsetLabelY="0" source="tJavaFlex_2" target="OUTPUT_1">
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="row14"/>
+    </connection>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tJavaFlex_2"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+    </subjob>
+    <jobletNodes componentName="OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="560" posY="240">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OUTPUT_1"/>
+      <elementParameter field="CHECK" name="STARTABLE" show="false" value="false"/>
+      <elementParameter field="CHECK" name="START" show="false" value="false"/>
+      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b&gt;__UNIQUE_NAME__&lt;/b&gt;&lt;br&gt;__COMMENT__"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="INFORMATION" value="false"/>
+      <elementParameter field="MEMO" name="COMMENT" value=""/>
+      <metadata connector="FLOW" name="OUTPUT_1">
+        <column comment="" key="false" length="-1" name="dateVal" nullable="true" originalLength="-1" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+    </jobletNodes>
+  </model:JobletProcess>
+  <TalendProperties:ByteArray/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_bbf0d46b-f50a-4c23-a37e-455196f2d71e"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>KV4tHqSCgXadeffrItUkEUhk9b4KZIEfvXWDxQyB47D+jKFt2OJO6HY0uCYotinjsb5c/DuMZsV2&#13;
+8ttedV4W3g==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_b59e0143-ca62-41c1-ab59-3b377cbb53d6"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>WKOELoRs3UbEL91TVnRNzeu/O65i3Qjht3kF5QXsA5pyWWnu/qcyg06ODx145kfXPzDEqNSgoJFW&#13;
+5uIiwcEnlw==</DigestValue></Reference></SignedInfo><SignatureValue>URbmuDiZIM4omiMZgKrPPe82K6pMXxr3+VBOdYxEBeBM1o33ciQofZn5N/PEf2o9T8pd1fPKQjJI&#13;
+pDMYEu/8H+H2xMAPOQwUtJFxY5CrBZcRmxQsWwgM3BeEntIBz0uaVfRWMVNoN0CEZRv71CWAoViw&#13;
+5e8E4SGDxqD7HsFkWSgEH/m7PLRfB72zh3xu0zw3AGIS2ZA8yUxaEs5H4y4vuT7C9Gv+RezY4Lww&#13;
+b85C7K/UyaH8XpadKysUgfA+IQWHAN5k0HXXQRAh7MUllHMK/ILfacZ4yHXRci29llubkiITqLWm&#13;
+nzGhk7eg3laDsD7XdGkp93dqVIY9mgO0/4wsUw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_b59e0143-ca62-41c1-ab59-3b377cbb53d6" Target="#_bbf0d46b-f50a-4c23-a37e-455196f2d71e"><Timestamp>2026-12-24 08:44:53</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

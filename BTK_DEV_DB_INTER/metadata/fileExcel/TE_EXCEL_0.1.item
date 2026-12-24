@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:FileExcelConnection Encoding="UTF-8" FilePath="C:/Users/abir_admin/Downloads/TE30092025.xlsx" FirstLineCaption="true" HeaderValue="2" Server="Localhost 127.0.0.1" SheetName="Sheet 1" UseHeader="true" dataPackage="_GIVZ8SkkEfGsZOyB6y72ZQ" decimalSeparator="'.'" firstColumn="1" name="TE_EXCEL" selectAllSheets="true" sheetList="Sheet 1:w&#10;" thousandSeparator="','" xmi:id="_GIVZ8CkkEfGsZOyB6y72ZQ">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+    <sheetColumns>I</sheetColumns>
+    <sheetColumns>J</sheetColumns>
+    <sheetColumns>K</sheetColumns>
+    <sheetColumns>L</sheetColumns>
+    <sheetColumns>M</sheetColumns>
+    <sheetColumns>N</sheetColumns>
+    <sheetColumns>O</sheetColumns>
+    <sheetColumns>P</sheetColumns>
+    <sheetColumns>Q</sheetColumns>
+    <sheetColumns>R</sheetColumns>
+    <sheetColumns>S</sheetColumns>
+    <sheetColumns>T</sheetColumns>
+    <sheetColumns>U</sheetColumns>
+    <sheetColumns>V</sheetColumns>
+    <sheetColumns>W</sheetColumns>
+    <sheetColumns>X</sheetColumns>
+    <sheetColumns>Y</sheetColumns>
+    <sheetColumns>Z</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile dataManager="_GIVZ8CkkEfGsZOyB6y72ZQ" name="default" xmi:id="_GIVZ8SkkEfGsZOyB6y72ZQ">
+    <ownedElement id="_iesoACkjEfGsZOyB6y72ZQ" label="metadata" xmi:id="_GIVZ8ikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataTable">
+      <feature label="PIN_CLI" length="15" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVZ8ykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="RELATION" length="86" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVZ9CkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="PORTEFEUILLE" length="28" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVZ9SkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="ENCOURS_ESCOMPTE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ9ikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="IMPAYE_ESCOMPTE" length="6" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ9ykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="INTERET_RETARD_ESCOMPTE" length="5" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVZ-CkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CREDIT_MOBILISABLE" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ-SkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CREDIT_COURS_TERME" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ-ikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CREDIT_MOYEN_LONG_TERME" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ-ykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="PRINCIPAL_IMPAYE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ_CkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="INTERET_CONVENTIONNEL_IMPAYE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ_SkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="INTERET_RETARD_IMPAYE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ_ikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="COMPTE_COURANT_DEBITEUR" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVZ_ykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CPT_DETTES_REPORT" length="1" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaACkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="AVANCES_DAT_BDC" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVaASkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="AUTRE_CREANCES" length="5" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaAikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="MCNE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaAykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="IMPAYE_MCNE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaBCkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="ICNE" length="9" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVaBSkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CPT_DEB_CTX" length="4" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaBikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="TOTAL_BILAN" length="11" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVaBykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="CRD_NOT_NON_DEBLOQUE" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaCCkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="EPS" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaCSkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="REMDOC" length="7" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaCikkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="TOTAL_HORS_BILAN" length="8" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_Integer" xmi:id="_GIVaCykkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+      <feature label="TOTAL_ENGAGEMENT" length="12" pattern="&quot;dd-MM-yyyy&quot;" talendType="id_String" xmi:id="_GIVaDCkkEfGsZOyB6y72ZQ" xsi:type="TalendMetadata:MetadataColumn"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_e246df76-ffc9-4243-a345-05832bf338ec"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>Gj5fmhdbJY4dY+dlNQ3HizrKfOUmm0nrcFwxRLs1Yhlgi2zL0NFXVF64c2EeQw620y6YlZXaKaoW&#13;
+yClCQx0q2A==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_03ec6bac-1313-4671-b443-06fdc646066b"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>PPj6xF3Cq4S2/R01hFLmncDrfMreyzC0XK+ZK5R3UwaSIFCukRChXDihGzJYhD5bMxOhlEG+i8hl&#13;
+e7N9WKIRpA==</DigestValue></Reference></SignedInfo><SignatureValue>WwYJkr/MRO52pud+TV5XUPtR2zB9ZSZt2ddsk2vTVkdxH+yikSwUm198TB3NHgIXPfeismn3EMr6&#13;
+G8B1bBPQe74p9dKan0PZHzwhUe2YYvajWxRVi2R+PB265jV3ohRR8zCCK/kvs7NdCQDJ+0rZ/1Sf&#13;
+d3OGmAWXSpCK1fsgXpuCrFunRGXy08apLK0WseVr9foFIB6MOJ5uYpTbd9gOTtwp6J2p1lrqyH6Y&#13;
+qQljQhv0czVOcjuHkTLsjFrYoLdEqDKYt6JVj61uKT6ViDeu9WZJ3a18M2eXJCUD1iAYax6oCeFO&#13;
+iM/ICog+EDUUbSWU7qvAbsGU26eGp5AvBmLYjg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_03ec6bac-1313-4671-b443-06fdc646066b" Target="#_e246df76-ffc9-4243-a345-05832bf338ec"><Timestamp>2026-12-24 08:45:17</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>
