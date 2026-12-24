@@ -1,0 +1,79 @@
+{
+  "itemId" : "_vlVTYAKdEfGm-e7osHPREg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOywcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOywsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOyw8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOyxMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOyxcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    }, {
+      "id" : "_2EOyxsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOyx8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOy0cN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOy0sN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOy08N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOy1MN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOy1cN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    }, {
+      "id" : "_2EOy1sN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOy18N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_2EClgMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_2EOyycN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Schema"
+    }, {
+      "id" : "_2EOyysN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Port"
+    }, {
+      "id" : "_2EOyy8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_AdditionalParams"
+    }, {
+      "id" : "_2EOyzMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Server"
+    }, {
+      "id" : "_2EOyzcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_ServiceName"
+    }, {
+      "id" : "_2EOyzsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Password"
+    }, {
+      "id" : "_2EOyz8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkDWH_Login"
+    } ]
+  } ]
+}

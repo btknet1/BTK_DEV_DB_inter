@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_tqqVILCwEe-WuMuRZ5GTXg">
+    <contextParameter comment="" name="connexion_BTK_oracle_login" prompt="connexion_BTK_oracle_login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVIbCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_password" prompt="connexion_BTK_oracle_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="" xmi:id="_tqqVIrCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_server" prompt="connexion_BTK_oracle_server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVI7CwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_port" prompt="connexion_BTK_oracle_port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="" xmi:id="_tqqVJLCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_service_name" prompt="connexion_BTK_oracle_service_name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVJbCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_schema" prompt="connexion_BTK_oracle_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVJrCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_additionalParams" prompt="connexion_BTK_oracle_additionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVJ7CwEe-WuMuRZ5GTXg"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="DEV" xmi:id="_tqqVKLCwEe-WuMuRZ5GTXg">
+    <contextParameter comment="" name="connexion_BTK_oracle_login" prompt="connexion_BTK_oracle_login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="bdbtk" xmi:id="_tqqVKbCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_password" prompt="connexion_BTK_oracle_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:b4B9/X0eb+ysOBiwOGnyeygXKy9Jg1vXdVmnBa4IhNNHj55w" xmi:id="_tqqVKrCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_server" prompt="connexion_BTK_oracle_server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="10.240.107.11" xmi:id="_tqqVK7CwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_port" prompt="connexion_BTK_oracle_port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="1521" xmi:id="_tqqVLLCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_service_name" prompt="connexion_BTK_oracle_service_name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="DLTBTK.BTKD.LOCAL" xmi:id="_tqqVLbCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_schema" prompt="connexion_BTK_oracle_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVLrCwEe-WuMuRZ5GTXg"/>
+    <contextParameter comment="" name="connexion_BTK_oracle_additionalParams" prompt="connexion_BTK_oracle_additionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_tqqVL7CwEe-WuMuRZ5GTXg"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_d9f57fa1-4931-4324-a94a-316e0eb4cd37"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>qYc9+d1C+BpaUNL+GklvJB89lDfnW5ZSrR6R3pS0YC0J5qEXdSeFje+UTF2FdKxNEGcg8dYDQ2vl&#13;
+fDVDjUxQgA==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_a6e79c85-88dc-4ee5-91cb-d8bd454f2492"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>RP5HPUXeKEwUAL+V/Gky5UMpRNYm++jGPuyTQz48AF0jO7C1JR25MjkaVh7xcwhca66SGjfUvupA&#13;
+M9RBTYORmQ==</DigestValue></Reference></SignedInfo><SignatureValue>moP1aFZZJulm/hTsqTpfDtnS7h/dwt/ucmc8r+oKVgQs3GLzCS4DQptQpdmvHDIa1Zs3fOHyu00n&#13;
+sveCN0pMiOPexReqA3Bzdh8XHwO/pL6GkB3SKE0UtFPO+hWFr105TL42ohWIlf5ArObVhJuDTXXS&#13;
+tqdZqh5IeM8p+KxZXIpKqjt7p6N5z5E7+1UlTuhWccIqkTJsKp6uGkOJNiKSxt//bZXCUISV2+25&#13;
+nZl4/1ruUh0Baf6g6V/ciSC56s0IbC8ALol6XDHfB7tyGm4sJV7kvKRp4iW7uw21buVNmvHgmEoy&#13;
+52pqioqA1L19DGayeQkcmGTBrC+dRNhR7QP6dQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_a6e79c85-88dc-4ee5-91cb-d8bd454f2492" Target="#_d9f57fa1-4931-4324-a94a-316e0eb4cd37"><Timestamp>2026-12-24 08:44:53</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

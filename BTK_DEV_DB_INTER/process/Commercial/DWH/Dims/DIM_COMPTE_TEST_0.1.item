@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ProcessType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:xmi="http://www.omg.org/XMI" defaultContext="Default" jobType="Standard" xmi:version="2.0">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" internalId="_6ur4sOoiEe-wtvE4F5pFwg" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4seoiEe-wtvE4F5pFwg" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur4suoiEe-wtvE4F5pFwg" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4s-oiEe-wtvE4F5pFwg" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur4tOoiEe-wtvE4F5pFwg" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_6ur4teoiEe-wtvE4F5pFwg" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:zUscXLJWWW6jxREIXNfOqjsQvG0QsFXF1fT31IoVkJDzuFVgkA=="/>
+    <contextParameter comment="" internalId="_6ur4tuoiEe-wtvE4F5pFwg" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_6ur4t-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur4uOoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur4ueoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_6ur4uuoiEe-wtvE4F5pFwg" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4u-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:UH/fekEkXud4vsixxjJvw4kU49PN1Q4sLPdWxFexhl6w8QSqyw=="/>
+    <contextParameter comment="" internalId="_6ur4vOoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4veoiEe-wtvE4F5pFwg" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter comment="" internalId="_6ur4vuoiEe-wtvE4F5pFwg" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4v-oiEe-wtvE4F5pFwg" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur4wOoiEe-wtvE4F5pFwg" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4weoiEe-wtvE4F5pFwg" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur4wuoiEe-wtvE4F5pFwg" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_6ur4w-oiEe-wtvE4F5pFwg" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:ktwKe24QCbRDo9jkPTbStPTKbDuVpfN9mrSY5hJ/mA14EabeBQ=="/>
+    <contextParameter comment="" internalId="_6ur4xOoiEe-wtvE4F5pFwg" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_6ur4xeoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur4xuoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur4x-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_6ur4yOoiEe-wtvE4F5pFwg" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4yeoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:qa6rkL/GLrhOV4dGUrlOK2WxTNDmziwjTPb1r62rsOxU8CuQ9g=="/>
+    <contextParameter comment="" internalId="_6ur4yuoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4y-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="DEV">
+    <contextParameter comment="" internalId="_6ur4zOoiEe-wtvE4F5pFwg" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4zeoiEe-wtvE4F5pFwg" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur4zuoiEe-wtvE4F5pFwg" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur4z-oiEe-wtvE4F5pFwg" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur40OoiEe-wtvE4F5pFwg" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_6ur40eoiEe-wtvE4F5pFwg" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:Z3GGCvyC0BSWo5Pt1B9g4Gh1Oh689DsHDrSK+viHfpACSMxS6g=="/>
+    <contextParameter comment="" internalId="_6ur40uoiEe-wtvE4F5pFwg" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_6ur40-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_6ur41OoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_6ur41eoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_6ur41uoiEe-wtvE4F5pFwg" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur41-oiEe-wtvE4F5pFwg" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:Nu1bEcA8Nnu27hpD08VPdAFG16/0Mw2+m0fjMGruQSmotHqAyg=="/>
+    <contextParameter comment="" internalId="_6ur42OoiEe-wtvE4F5pFwg" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_6ur42eoiEe-wtvE4F5pFwg" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" show="false" value="Info"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" show="false" value="0"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" show="false" value="0"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" show="false" value=""/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" show="false" value="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" show="false" value="enc:system.encryption.key.v1:sNGDAFC38ebdn2z6PL5P6jdnpmCetdDuPdw1Sp5D"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" show="false" value="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" show="false" value="&quot;C:/Program Files (x86)/Talend-Studio/studio/workspace/.metadata&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" show="false" value="&quot;stats_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" show="false" value="&quot;logs_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" show="false" value="&quot;meter_file.txt&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" show="false" value="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" show="false" value="JDBCOutput"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_12"/>
+    <elementParameter field="TEXT" name="URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DATASOURCE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:q0RSTIwZ+YZcoY9irwaG7z4C3EDC5MvOLNusUh6g"/>
+    <elementParameter field="FILE" name="DBFILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" show="false" value=""/>
+  </parameters>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="360" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="560" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_m2Nl4MN0Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkODS_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkODS_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkODS_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:q/84jILmECq0SQuYHpfPVpNqzj1kQ9zLMKRGWg9WAjQWaP6SsoQnULtOAcaBCFk8PlZN+4j4aex49JQy1tw="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:g2Qjv9uNNusM3ApWM8BcTeXxHH1vdkV0fMB+2iIl"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:uTHC6IgoOuDcZKv2xnign9KmZDdCmqdKCH7nvW7v"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkODS_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkODS_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="800" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:HA+F7Gw3r8D5A9uXL5imtuWYZbj4xDFD4Dr5PGiILReiHP+hH08eCBaIcJbarTC5o4/JPpOkMHJKzw8qZkQ="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:pdgOsZeDXfot/6cmar6YGMDzH5lN5vMlOcg60ZUR"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:DhHUy+icGxZ7YsABEVUWnBcJjXGMi4p6LYkXFPLr"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkDWH_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tDBConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk1"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBConnection_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk2"/>
+  </connection>
+  <subjob>
+    <elementParameter field="CHECK" name="COLLAPSED" show="false" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_92408361-c07a-4647-b0fe-19934787b1b8"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>63fflVaXFoib1YP6znUozIWayievfVnhZJBAqV+Veo79k21VUPf4mH04JHk6dv/rjCKsTBjpeDj9&#13;
+tCDljs3Kog==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_c4e62c36-328f-4ff3-9f50-dfa2f6a1dce4"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>9mYHHrUdMsGntZ5716UPVDXWaLvGATO7W8f/Sxwdg4upQkNDVQh7NTyDb9XaiWEa/DJt2IuQ74V+&#13;
+0ekAxy1CsQ==</DigestValue></Reference></SignedInfo><SignatureValue>f9bP1yXMxAJcFGa+NgAJzz5ax7xPcbvTh6/kc9TDX0+IGY9vBctWgvHXWmaZf/AzkvLKM/bFVf4O&#13;
+45o7n09F+0MhNRQcVwUGUzeHJUIUPKIpZWWcLvUQiU+Ce/3Gl8Ob/SbFRjVO8xv3UT9nRXaFIEG3&#13;
+Q2yAvoRPR8UENnG67dnuN0gcAVnLvwxCrGcKpKlqrkoKe+LCWvhYNKCKTiumZi+pkvw0B105RRE5&#13;
+VVwHAMplBEyEN7OrRJ1E38i+kJJGtgk+ErvHG2Y0W5KXmTPrQVZD/m2BmZf4SHfpV+szYvpPo+3L&#13;
+wyQuMD3F9sA6SYNFzhqKhjfQVbQJP0dDTJdvOA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_c4e62c36-328f-4ff3-9f50-dfa2f6a1dce4" Target="#_92408361-c07a-4647-b0fe-19934787b1b8"><Timestamp>2026-12-24 08:44:54</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ProcessType>

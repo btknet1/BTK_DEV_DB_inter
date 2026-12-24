@@ -1,0 +1,1160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ProcessType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" defaultContext="Default" jobType="Standard" xmi:version="2.0">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" internalId="_YV0CYJu0EfG9E7XjklfEXQ" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CYZu0EfG9E7XjklfEXQ" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0CYpu0EfG9E7XjklfEXQ" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CY5u0EfG9E7XjklfEXQ" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0CZJu0EfG9E7XjklfEXQ" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_YV0CZZu0EfG9E7XjklfEXQ" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:yyL0cW6Ehb5b8Y/zOn81Zxynf0bwCO282ivIKeODQbwx9dhRCA=="/>
+    <contextParameter comment="" internalId="_YV0CZpu0EfG9E7XjklfEXQ" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_YV0CZ5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0CaJu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0CaZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_YV0Capu0EfG9E7XjklfEXQ" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0Ca5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:F673P6KohP2v2uYlWKrpQHAM8t4S2u4sMT4eCGmyChdoVb6xiQ=="/>
+    <contextParameter comment="" internalId="_YV0CbJu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CbZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_5u15IJ1gEfGvFvtj4qQipA" name="var" prompt="var?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter comment="" internalId="_YV0Cbpu0EfG9E7XjklfEXQ" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0Cb5u0EfG9E7XjklfEXQ" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0CcJu0EfG9E7XjklfEXQ" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CcZu0EfG9E7XjklfEXQ" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0Ccpu0EfG9E7XjklfEXQ" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_YV0Cc5u0EfG9E7XjklfEXQ" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:hKVLyh1FnoTfReZFc0FDM0HQ2vdpGboNNxgXppn5e9SrP/MdZQ=="/>
+    <contextParameter comment="" internalId="_YV0CdJu0EfG9E7XjklfEXQ" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_YV0CdZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0Cdpu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0Cd5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_YV0CeJu0EfG9E7XjklfEXQ" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CeZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:4qbkuGmklBF9qDsjgwA6ssZUIAnFoLfLolDeNvqpLWDfR7pqeQ=="/>
+    <contextParameter comment="" internalId="_YV0Cepu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0Ce5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_5u15IZ1gEfGvFvtj4qQipA" name="var" prompt="var?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="DEV">
+    <contextParameter comment="" internalId="_YV0CfJu0EfG9E7XjklfEXQ" name="connection_BtkODS_Schema" prompt="connection_BtkODS_Schema?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0CfZu0EfG9E7XjklfEXQ" name="connection_BtkODS_Port" prompt="connection_BtkODS_Port?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0Cfpu0EfG9E7XjklfEXQ" name="connection_BtkODS_AdditionalParams" prompt="connection_BtkODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0Cf5u0EfG9E7XjklfEXQ" name="connection_BtkODS_Server" prompt="connection_BtkODS_Server?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0CgJu0EfG9E7XjklfEXQ" name="connection_BtkODS_ServiceName" prompt="connection_BtkODS_ServiceName?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="pdbods.btkd.local"/>
+    <contextParameter comment="" internalId="_YV0CgZu0EfG9E7XjklfEXQ" name="connection_BtkODS_Password" prompt="connection_BtkODS_Password?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:Wpj28b7xBd6Rv81i9S4tTaEW5mob8qEEPt+VNTSDV04JSzBssw=="/>
+    <contextParameter comment="" internalId="_YV0Cgpu0EfG9E7XjklfEXQ" name="connection_BtkODS_Login" prompt="connection_BtkODS_Login?" promptNeeded="false" repositoryContextId="_bYa3cMN1Ee-SIsx_MMkrZA" type="id_String" value="ods"/>
+    <contextParameter comment="" internalId="_YV0Cg5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_Server" prompt="connection_BtkDWH_Server?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="10.240.107.80"/>
+    <contextParameter comment="" internalId="_YV0ChJu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Port" prompt="connection_BtkDWH_Port?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="1521"/>
+    <contextParameter comment="" internalId="_YV0ChZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Login" prompt="connection_BtkDWH_Login?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="DWH"/>
+    <contextParameter comment="" internalId="_YV0Chpu0EfG9E7XjklfEXQ" name="connection_BtkDWH_AdditionalParams" prompt="connection_BtkDWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0Ch5u0EfG9E7XjklfEXQ" name="connection_BtkDWH_Password" prompt="connection_BtkDWH_Password?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_Password" value="enc:system.encryption.key.v1:chBiQqre2gWDq5WEdMb420TwlJcIs/pzer9b4xobPThM6Mbnxg=="/>
+    <contextParameter comment="" internalId="_YV0pcJu0EfG9E7XjklfEXQ" name="connection_BtkDWH_Schema" prompt="connection_BtkDWH_Schema?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value=""/>
+    <contextParameter comment="" internalId="_YV0pcZu0EfG9E7XjklfEXQ" name="connection_BtkDWH_ServiceName" prompt="connection_BtkDWH_ServiceName?" promptNeeded="false" repositoryContextId="_2EClgMN1Ee-SIsx_MMkrZA" type="id_String" value="PDBBTK.BTKD.LOCAL"/>
+    <contextParameter comment="" internalId="_5u15Ip1gEfGvFvtj4qQipA" name="var" prompt="var?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" show="false" value="Info"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" show="false" value="0"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" show="false" value="0"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" show="false" value=""/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" show="false" value=""/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" show="false" value="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" show="false" value="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" show="false" value=""/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" show="false" value="enc:system.encryption.key.v1:sNGDAFC38ebdn2z6PL5P6jdnpmCetdDuPdw1Sp5D"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" show="false" value="Warning"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" show="false" value="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" show="false" value="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" show="false" value="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" show="false" value="&quot;C:/Program Files (x86)/Talend-Studio/studio/workspace/.metadata&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" show="false" value="&quot;stats_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" show="false" value="&quot;logs_file.txt&quot;"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" show="false" value="&quot;meter_file.txt&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="ISO-8859-15"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" show="false" value="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" show="false" value="JDBCOutput"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_12"/>
+    <elementParameter field="TEXT" name="URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DATASOURCE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:q0RSTIwZ+YZcoY9irwaG7z4C3EDC5MvOLNusUh6g"/>
+    <elementParameter field="FILE" name="DBFILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" show="false" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" show="false" value=""/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" show="false" value=""/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" show="false" value="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" show="false" value=""/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" show="false" value=""/>
+    <routinesParameter id="_7caJ0NmZEe-0mvTfMlFz8w" name="DynamicConcatenate_Fields"/>
+  </parameters>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="80" posY="320">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_1"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:0MkCLHv1RDbnfViMGexDmo2w7F84R8WQ4yqy9VZz"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#13;&#10;SELECT&#13;&#10;    CODTRS,&#13;&#10;    CLI,&#13;&#10;    TYPE_TITRE,&#13;&#10;    TYPE_OPE,&#13;&#10;    DATE_OPE,&#13;&#10;    NUMERO_OPE,&#13;&#10;    QUANTITE_OPE,&#13;&#10;    COURS_OPE,&#13;&#10;    MONTANT_OPE,&#13;&#10;    QUANTITE_STOCK,&#13;&#10;    VALEUR_STOCK,&#13;&#10;    PRIX_UNITAIRE_STOCK&#13;&#10;FROM SICAV_MUTBTK_HIS_OPE&#13;&#10;UNION ALL&#13;&#10;SELECT&#13;&#10;    CODTRS,&#13;&#10;    CLI,&#13;&#10;    TYPE_TITRE,&#13;&#10;    TYPE_OPE,&#13;&#10;    DATE_OPE,&#13;&#10;    NUMERO_OPE,&#13;&#10;    QUANTITE_OPE,&#13;&#10;    COURS_OPE,&#13;&#10;    MONTANT_OPE,&#13;&#10;    QUANTITE_STOCK,&#13;&#10;    VALEUR_STOCK,&#13;&#10;    PRIX_UNITAIRE_STOCK&#13;&#10;FROM SICAV_OPE&#13;&#10;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="true"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="true"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODTRS"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CLI"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_TITRE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NUMERO_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="COURS_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MONTANT_OPE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALEUR_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="PRIX_UNITAIRE_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="ODS_SICAV"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_1">
+      <column comment="" key="false" length="20" name="CODTRS" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="CLI" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPE" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="NUMERO_OPE" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPE" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPE" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPE" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="200" posY="320">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tMap_1"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_SAdp4Ju0EfG9E7XjklfEXQ-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" show="false" value="true"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" show="false" value="0"/>
+    <elementParameter field="TEXT" name="JACCARD" show="false" value="0"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="SICAV_X_SK_CLIENT">
+      <column comment="" key="false" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables minimized="true" name="Var" sizeState="INTERMEDIATE"/>
+      <outputTables name="SICAV_X_SK_CLIENT" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="ODS_SICAV.CODTRS " name="CODE_TR_SICAV" type="id_String"/>
+        <mapperTableEntries expression="ODS_SICAV.TYPE_TITRE " name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="ODS_SICAV.TYPE_OPE " name="TYPE_OPERATION" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="ODS_SICAV.DATE_OPE " name="DATE_OPERATION" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="ODS_SICAV.NUMERO_OPE " name="NUMERO_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="ODS_SICAV.QUANTITE_OPE " name="QUANTITE_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="ODS_SICAV.COURS_OPE " name="COURS_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="ODS_SICAV.MONTANT_OPE " name="MONTANT_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="ODS_SICAV.QUANTITE_STOCK " name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="ODS_SICAV.VALEUR_STOCK " name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="ODS_SICAV.PRIX_UNITAIRE_STOCK " name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="FromBTK_DIM_CLIENT.SK_CLIENT " name="SK_CLIENT" type="id_Integer"/>
+      </outputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="ODS_SICAV" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="CODTRS" type="id_String"/>
+        <mapperTableEntries name="CLI" type="id_String"/>
+        <mapperTableEntries name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries name="TYPE_OPE" nullable="true" type="id_String"/>
+        <mapperTableEntries name="DATE_OPE" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="NUMERO_OPE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="QUANTITE_OPE" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="COURS_OPE" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="MONTANT_OPE" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+      </inputTables>
+      <inputTables activateCondensedTool="true" lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="FromBTK_DIM_CLIENT" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="ODS_SICAV.CLI " name="CODE_CLIENT" nullable="true" operator="=" type="id_String"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="200" posY="520">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_2"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" show="false" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:9GUQjOYZRExezSMPT/W0Z8+s2ffanp9qiB5290okFKtrzO+BHJnMhHKTYd6vsHqlz4hoPgvFH7krUXBLKyc="/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#13;&#10;SELECT &#13;&#10;SK_CLIENT,&#13;&#10;CODE_CLIENT &#13;&#10;FROM  BTK_DIM_CLIENT&#13;&#10;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="true"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BTK_DIM_CLIENT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_2">
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="15" name="CODE_CLIENT" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tJavaRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="320">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tJavaRow_1"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="//Code généré selon les schémas d'entrée et de sortie&#13;&#10;output_row.CODE_TR_SICAV = input_row.CODE_TR_SICAV;&#13;&#10;output_row.TYPE_TITRE = input_row.TYPE_TITRE;&#13;&#10;output_row.TYPE_OPERATION = input_row.TYPE_OPERATION;&#13;&#10;output_row.DATE_OPERATION = input_row.DATE_OPERATION;&#13;&#10;output_row.NUMERO_OPERATION = input_row.NUMERO_OPERATION;&#13;&#10;output_row.QUANTITE_OPERATION = input_row.QUANTITE_OPERATION;&#13;&#10;output_row.COURS_OPERATION = input_row.COURS_OPERATION;&#13;&#10;output_row.MONTANT_OPERATION = input_row.MONTANT_OPERATION;&#13;&#10;output_row.QUANTITE_STOCK = input_row.QUANTITE_STOCK;&#13;&#10;output_row.VALEUR_STOCK = input_row.VALEUR_STOCK;&#13;&#10;output_row.PRIX_UNITAIRE_STOCK = input_row.PRIX_UNITAIRE_STOCK;&#13;&#10;output_row.SK_CLIENT = input_row.SK_CLIENT;&#10;output_row.ConcatenatedFields = DynamicConcatenate_Fields.getDynamicRow(input_row, input_row.getClass().getDeclaredFields(),&quot;|&quot;);&#13;&#10;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJavaRow_1">
+      <column comment="" key="false" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tAddCRCRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="440" posY="320">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tAddCRCRow_1"/>
+    <elementParameter field="TABLE" name="IMPLICATION">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_TR_SICAV"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_TITRE"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NUMERO_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="COURS_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MONTANT_OPERATION"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_STOCK"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALEUR_STOCK"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="PRIX_UNITAIRE_STOCK"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="USE_IN_CRC" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="USE_IN_CRC" value="false"/>
+    </elementParameter>
+    <elementParameter field="CLOSED_LIST" name="CRC_TYPE" value="crc32"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tAddCRCRow_1">
+      <column comment="" key="false" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ConcatenatedFields" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="CRC" nullable="true" originalLength="-1" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="760" posY="360">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tMap_2"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_SAdp4Ju0EfG9E7XjklfEXQ-tMap_2-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" show="false" value="true"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" show="false" value="0"/>
+    <elementParameter field="TEXT" name="JACCARD" show="false" value="0"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="insert_row">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="FLOW" name="update_row">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables minimized="true" name="Var" sizeState="INTERMEDIATE"/>
+      <outputTables activateCondensedTool="true" activateExpressionFilter="true" expressionFilter="row2.CODE_TR_SICAV == null" name="insert_row" rejectInnerJoin="true" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="row1.CODE_TR_SICAV " name="CODE_TR_SICAV" type="id_String"/>
+        <mapperTableEntries expression="row1.TYPE_TITRE " name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.TYPE_OPERATION " name="TYPE_OPERATION" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.DATE_OPERATION " name="DATE_OPERATION" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="row1.NUMERO_OPERATION " name="NUMERO_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.QUANTITE_OPERATION " name="QUANTITE_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.COURS_OPERATION " name="COURS_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.MONTANT_OPERATION " name="MONTANT_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.QUANTITE_STOCK " name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.VALEUR_STOCK " name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.PRIX_UNITAIRE_STOCK " name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.SK_CLIENT " name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="row1.ConcatenatedFields " name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.CRC " name="CRC" nullable="true" type="id_Long"/>
+      </outputTables>
+      <outputTables activateExpressionFilter="true" expressionFilter="row2.CODE_TR_SICAV != null&#13;&#10;&amp;&amp; row1.CRC != null&#13;&#10;&amp;&amp; row2.CRC != null&#13;&#10;&amp;&amp; !row1.CRC.equals(row2.CRC)" name="update_row" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="row2.CODE_TR_SICAV " name="CODE_TR_SICAV" type="id_String"/>
+        <mapperTableEntries expression="row1.TYPE_TITRE " name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.TYPE_OPERATION " name="TYPE_OPERATION" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.DATE_OPERATION " name="DATE_OPERATION" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="row2.NUMERO_OPERATION " name="NUMERO_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.QUANTITE_OPERATION " name="QUANTITE_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.COURS_OPERATION " name="COURS_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.MONTANT_OPERATION " name="MONTANT_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.QUANTITE_STOCK " name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries expression="row1.VALEUR_STOCK " name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.PRIX_UNITAIRE_STOCK " name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries expression="row1.SK_CLIENT " name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries expression="row1.ConcatenatedFields " name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="row1.CRC " name="CRC" nullable="true" type="id_Long"/>
+      </outputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="row1" sizeState="INTERMEDIATE">
+        <mapperTableEntries name="CODE_TR_SICAV" type="id_String"/>
+        <mapperTableEntries name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries name="TYPE_OPERATION" nullable="true" type="id_String"/>
+        <mapperTableEntries name="DATE_OPERATION" nullable="true" type="id_Date"/>
+        <mapperTableEntries name="NUMERO_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="QUANTITE_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="COURS_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="MONTANT_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries name="ConcatenatedFields" nullable="true" type="id_String"/>
+        <mapperTableEntries name="CRC" nullable="true" type="id_Long"/>
+      </inputTables>
+      <inputTables lookupMode="LOAD_ONCE" matchingMode="UNIQUE_MATCH" name="row2" sizeState="INTERMEDIATE">
+        <mapperTableEntries expression="row1.CODE_TR_SICAV " name="CODE_TR_SICAV" operator="=" type="id_String"/>
+        <mapperTableEntries name="TYPE_TITRE" nullable="true" type="id_String"/>
+        <mapperTableEntries name="TYPE_OPERATION" nullable="true" type="id_String"/>
+        <mapperTableEntries expression="" name="DATE_OPERATION" nullable="true" type="id_Date"/>
+        <mapperTableEntries expression="row1.NUMERO_OPERATION " name="NUMERO_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="QUANTITE_OPERATION" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="COURS_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="MONTANT_OPERATION" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="QUANTITE_STOCK" nullable="true" type="id_Integer"/>
+        <mapperTableEntries name="VALEUR_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="PRIX_UNITAIRE_STOCK" nullable="true" type="id_Float"/>
+        <mapperTableEntries name="SK_CLIENT" type="id_Integer"/>
+        <mapperTableEntries name="CONCATENATEDFIELDS" nullable="true" type="id_String"/>
+        <mapperTableEntries name="CRC" nullable="true" type="id_Long"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tOracleOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1040" posY="360">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBOutput_1"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" show="false" value=""/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="TABLESCHEMA" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:3h1Fw76iOsWotSTg4NffSbUW+JuccL0U/LPACFBxXgTVRFZNFSt7TnriwG9NgnH+YvEMHcCFzYs37tW7tLw="/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;TEST_FAIT_SICAV&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="NONE"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="Warning : this component configuration will automatically generate a commit before data insert/update/delete"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:SCHEMA_TYPE" show="false" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:REPOSITORY_SCHEMA_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA - TEST_FAIT_SICAV"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_ALTERNATE_SCHEMA" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ALTERNATE_SCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_TR_SICAV"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_TITRE"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NUMERO_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="COURS_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MONTANT_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALEUR_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="PRIX_UNITAIRE_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="CONVERT_COLUMN_TABLE_TO_UPPERCASE" value="false"/>
+    <elementParameter field="CHECK" name="CONTAIN_BLOB_FROM_OTHER_DB" value="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true"/>
+    <elementParameter field="CHECK" name="USE_BATCH_AND_USE_CONN" show="false" value="false"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
+    <elementParameter field="CHECK" name="USE_TIMESTAMP_FOR_DATE_TYPE" value="true"/>
+    <elementParameter field="CHECK" name="TRIM_CHAR" value="true"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkDWH"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_1">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tOracleOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1040" posY="520">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBOutput_3"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" show="false" value=""/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="TABLESCHEMA" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:vvQcVOVxjop6VXXpqUOLfBMw/hBs7NFL6xsYWXWnu4+wvT7EglnVl2bsBVoSu+nsb2KDnJSvgcgPHbjKFOc="/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;TEST_FAIT_SICAV&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="NONE"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="Warning : this component configuration will automatically generate a commit before data insert/update/delete"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="UPDATE"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:SCHEMA_TYPE" show="false" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:REPOSITORY_SCHEMA_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA - TEST_FAIT_SICAV"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_ALTERNATE_SCHEMA" show="false" value="false"/>
+    <elementParameter field="TEXT" name="ALTERNATE_SCHEMA" show="false" value="&quot;&quot;"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_TR_SICAV"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_TITRE"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NUMERO_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="COURS_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MONTANT_OPERATION"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALEUR_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="PRIX_UNITAIRE_STOCK"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ConcatenatedFields"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="CONVERT_COLUMN_TABLE_TO_UPPERCASE" value="false"/>
+    <elementParameter field="CHECK" name="CONTAIN_BLOB_FROM_OTHER_DB" value="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true"/>
+    <elementParameter field="CHECK" name="USE_BATCH_AND_USE_CONN" show="false" value="false"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
+    <elementParameter field="CHECK" name="USE_TIMESTAMP_FOR_DATE_TYPE" value="true"/>
+    <elementParameter field="CHECK" name="TRIM_CHAR" value="true"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkDWH"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_3">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" key="true" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="true" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="126" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="126" pattern="" precision="-1" sourceType="INTEGER" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="ConcatenatedFields" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="30" name="CRC" nullable="true" originalLength="30" precision="0" sourceType="" type="id_Long" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" originalLength="-1" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tOracleInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="360" posY="240">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_3"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" show="false" value="ORACLE_SID"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" show="false" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="HOST" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="Oracle"/>
+    <elementParameter field="TEXT" name="PORT" show="false" value="&quot;1521&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" show="false" value="enc:system.encryption.key.v1:gvUNZr6kCuUh1+DIzp/JxT9bQp9UfjR7y4VPG9Sz"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:oci:/@talend&quot;"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;TEST_FAIT_SICAV&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" show="false" value=""/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &quot;&#13;&#10;+ &quot;CODE_TR_SICAV, &quot;&#13;&#10;+ &quot;TYPE_TITRE, &quot;&#13;&#10;+ &quot;TYPE_OPERATION, &quot;&#13;&#10;+ &quot;DATE_OPERATION, &quot;&#13;&#10;+ &quot;NUMERO_OPERATION, &quot;&#13;&#10;+ &quot;QUANTITE_OPERATION, &quot;&#13;&#10;+ &quot;COURS_OPERATION, &quot;&#13;&#10;+ &quot;MONTANT_OPERATION, &quot;&#13;&#10;+ &quot;QUANTITE_STOCK, &quot;&#13;&#10;+ &quot;VALEUR_STOCK, &quot;&#13;&#10;+ &quot;PRIX_UNITAIRE_STOCK, &quot;&#13;&#10;+ &quot;SK_CLIENT, &quot;&#13;&#10;+ &quot;CONCATENATEDFIELDS, &quot;&#13;&#10;+ &quot;CRC &quot;&#13;&#10;+ &quot;FROM TEST_FAIT_SICAV&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" show="false" value="oracle_id"/>
+    <elementParameter field="TEXT" name="PROPERTIES" show="false" value="&quot;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" show="false" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="IS_CONVERT_XMLTYPE" value="false"/>
+    <elementParameter field="TABLE" name="CONVERT_XMLTYPE" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" show="false" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_CURSOR" value="false"/>
+    <elementParameter field="TEXT" name="CURSOR_SIZE" show="false" value="1000"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="CODE_TR_SICAV"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_TITRE"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="TYPE_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="DATE_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NUMERO_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="COURS_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="MONTANT_OPERATION"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="QUANTITE_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="VALEUR_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="PRIX_UNITAIRE_STOCK"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="SK_CLIENT"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CONCATENATEDFIELDS"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="CRC"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="NO_NULL_VALUES" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" show="false" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BTK_FAIT_OPERATION_SICAV&lt;br&gt;                   INPUT"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_3">
+      <column comment="" key="false" length="20" name="CODE_TR_SICAV" nullable="false" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="20" name="TYPE_TITRE" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="TYPE_OPERATION" nullable="true" originalLength="-1" pattern="" precision="0" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="DATE_OPERATION" nullable="true" originalLength="10" pattern="&quot;dd/MM/yyyy&quot;" precision="0" sourceType="DATE" type="id_Date" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="NUMERO_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_OPERATION" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="COURS_OPERATION" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="MONTANT_OPERATION" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="QUANTITE_STOCK" nullable="true" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="VALEUR_STOCK" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="126" name="PRIX_UNITAIRE_STOCK" nullable="true" originalLength="-1" pattern="" precision="-1" sourceType="FLOAT" type="id_Float" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="30" name="SK_CLIENT" nullable="false" originalLength="30" pattern="" precision="0" sourceType="INTEGER" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="130" name="CONCATENATEDFIELDS" nullable="true" originalLength="130" pattern="" precision="-1" sourceType="VARCHAR2" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="30" name="CRC" nullable="true" originalLength="30" pattern="" precision="-1" sourceType="NUMBER" type="id_Long" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tPostjob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="240" posY="840">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPostjob_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="520" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_m2Nl4MN0Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkODS_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkODS_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkODS_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkODS_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkODS_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:9YnqNvrOMYet5Tyc8fIlguBLmYB0xk1r0EOxdDPyD8li7FMgWBSMJ0cFjnZ+IFyRhLiQhG7uHyQ6q7Ha8BE="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:5YP8KLf970YlBMzzkxqfbKAHsYdPcqMkZdJSrwy/"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:tZ19bfiFYd34U4zBFdIfXILa7DaM8rPk52GnuejZ"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkODS_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkODS_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="840">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_1"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="LABEL" value="Close_BtkOdsConection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="760" posY="40">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" show="false" value="_sDUHcMN1Ee-SIsx_MMkrZA"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_TYPE" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_18"/>
+    <elementParameter field="TEXT" name="RAC_URL" show="false" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="CHECK" name="USE_TNS_FILE" value="false"/>
+    <elementParameter field="FILE" name="TNS_FILE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TNS_EDITOR" name="TNS_EDITOR" show="false" value=""/>
+    <elementParameter field="TEXT" name="HOST" value="context.connection_BtkDWH_Server"/>
+    <elementParameter field="TEXT" name="TYPE" show="false" value="ORACLE_SERVICE_NAME"/>
+    <elementParameter field="TEXT" name="PORT" value="context.connection_BtkDWH_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" show="false" value="context.connection_BtkDWH_ServiceName"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="context.connection_BtkDWH_Schema"/>
+    <elementParameter field="TEXT" name="USER" value="context.connection_BtkDWH_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:6PRFPFP5EUMq1zCriKaR7sJPRR0BxqJN1OFaNBb/mGw+9ZhT24uQF7TNruDPGYDzTD+NcGriTraotEwoxQY="/>
+    <elementParameter field="CHECK" name="USE_SSL" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_TRUSTSERVER_TRUSTSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUSTSERVER_PASSWORD" show="false" value="enc:system.encryption.key.v1:Vr5TM+vjSU7u9BO2Y4aY3CleJqZepHtLS9qpeep0"/>
+    <elementParameter field="CHECK" name="NEED_CLIENT_AUTH" show="false" value="false"/>
+    <elementParameter field="FILE" name="SSL_KEYSTORE" show="false" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_KEYSTORE_PASSWORD" show="false" value="enc:system.encryption.key.v1:q9Enk1pml1I4Ucc4qLraxUEUSZ7rPAHnb5MjfkMI"/>
+    <elementParameter field="CHECK" name="DISABLE_CBC_PROTECTION" show="false" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" show="false" value="&quot;ISO-8859-15&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.connection_BtkDWH_AdditionalParams"/>
+    <elementParameter field="LABEL" name="NOTE" value="*Note: Example for Additional JDBC Parameters: &quot;parameterName1=value1&amp;&amp;parameterName2=value2&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" show="false" value=""/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" show="false" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="JDBC_URL" show="false" value="&quot;jdbc:oracle:thin:USER/MDP@server&quot;"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NLS" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="BtkDWH_Connection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tOracleClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="720" posY="840">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_2"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="TEXT" name="LABEL" value="Close_BtkDwhConection"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tDBConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk1"/>
+  </connection>
+  <connection connectorName="FLOW" label="ODS_SICAV" lineStyle="0" metaname="tDBInput_1" offsetLabelX="0" offsetLabelY="0" source="tDBInput_1" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="ODS_SICAV"/>
+  </connection>
+  <connection connectorName="FLOW" label="SICAV_X_SK_CLIENT" lineStyle="0" metaname="SICAV_X_SK_CLIENT" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tJavaRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="SICAV_X_SK_CLIENT"/>
+  </connection>
+  <connection connectorName="FLOW" label="FromBTK_DIM_CLIENT" lineStyle="8" metaname="tDBInput_2" offsetLabelX="0" offsetLabelY="0" source="tDBInput_2" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="FromBTK_DIM_CLIENT"/>
+  </connection>
+  <connection connectorName="FLOW" label="SRC_SICAV" lineStyle="0" metaname="tJavaRow_1" offsetLabelX="0" offsetLabelY="0" source="tJavaRow_1" target="tAddCRCRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="SRC_SICAV"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tAddCRCRow_1" offsetLabelX="0" offsetLabelY="0" source="tAddCRCRow_1" target="tMap_2">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="row1"/>
+  </connection>
+  <connection connectorName="FLOW" label="insert_row" lineStyle="0" metaname="insert_row" offsetLabelX="0" offsetLabelY="0" outputId="1" source="tMap_2" target="tDBOutput_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="insert_row"/>
+  </connection>
+  <connection connectorName="FLOW" label="update_row" lineStyle="0" metaname="update_row" offsetLabelX="0" offsetLabelY="0" outputId="2" source="tMap_2" target="tDBOutput_3">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="update_row"/>
+  </connection>
+  <connection connectorName="FLOW" label="row2" lineStyle="8" metaname="tDBInput_3" offsetLabelX="0" offsetLabelY="0" source="tDBInput_3" target="tMap_2">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="CONCATENATEDFIELDS"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="CRC"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="row2"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPostjob_1" offsetLabelX="0" offsetLabelY="0" source="tPostjob_1" target="tDBClose_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk2"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBConnection_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk3"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBClose_1" offsetLabelX="0" offsetLabelY="0" source="tDBClose_1" target="tDBClose_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="OnComponentOk4"/>
+  </connection>
+  <subjob>
+    <elementParameter field="CHECK" name="COLLAPSED" show="false" value="true"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" show="false" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPrejob_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBInput_1"/>
+    <elementParameter field="TEXT" name="SUBJOB_TITLE" value="test fait sicav"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;128;192"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" show="false" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tPostjob_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_1"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBConnection_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" show="false" value="tDBClose_2"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" show="false" value="0;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="247;247;247"/>
+  </subjob>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_fc1e76cc-f666-42bd-a4e1-e644dd371d1b"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>pCEa1BLWkEJT8op7XdsvTNlojkJtrBQFiJ1kkf4kw0r43rk/hvLoaGHkaxwSPRNLusStzzkPEN9e&#13;
+cGhy4yl09w==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_1e647cc4-83f3-4023-8efa-ce849ba1c5c9"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>1wBv/Wtoz+aCP3ues6P0gZa8UOSIaVUK93sunLzDbGJ1zCur9LAh0ZjF+35CISN2c0uzM0gtMWEj&#13;
+lCny7DgjUA==</DigestValue></Reference></SignedInfo><SignatureValue>jXhIYLcUm2PFntq4kG+MvEP2b0FXoEla26pu5YZN6zT1+UvzOZjMuVix+051U1Gj78QkEf3Lk88o&#13;
+UK7Tzi+XchKOVTjcX0Xnqfo3tqVUCOzUXENlOyJfrPJhiUc2D+geg9JPh/WLtV0RgpSIGv/DurK2&#13;
+jyKw7ly80vxzKujkylpulrPMJ3A5kvZpRq0CBISwl3DvMfzzau57JrgdmHGtmODevBvtynPtyC3S&#13;
+ZisbVTZZ2SVyKQCI076aNDwC76UUhIl8clsFFu1qQ2qTLs+hqLGAZ8/1y6sZwqG4HA206Bode/kL&#13;
+xkmfmkuH6ML7kGWiZdclcn4YejJ36bWwUHltdA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_1e647cc4-83f3-4023-8efa-ce849ba1c5c9" Target="#_fc1e76cc-f666-42bd-a4e1-e644dd371d1b"><Timestamp>2026-12-24 08:45:15</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ProcessType>

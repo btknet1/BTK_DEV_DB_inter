@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmi:version="2.0">
+  <TalendMetadata:DatabaseConnection AdditionalParams="context.connection_BTKD_AdditionalParams" ContextId="_YjEa8MN1Ee-SIsx_MMkrZA" ContextMode="true" DatabaseType="Oracle with service name" DatasourceName="" DbmsId="oracle_id" DriverClass="oracle.jdbc.OracleDriver" FileFieldName="" NullChar="" Password="context.connection_BTKD_Password" Port="context.connection_BTKD_Port" ProductId="ORACLE" SID="context.connection_BTKD_ServiceName" SQLMode="false" ServerName="context.connection_BTKD_Server" SqlSynthax="" StandardSQL="true" StringQuote="" URL="jdbc:oracle:thin:@(description=(address=(protocol=tcp)(host=10.240.107.11)(port=1521))(connect_data=(service_name=DLTBTK.BTKD.LOCAL)))" UiSchema="context.connection_BTKD_Schema" Username="context.connection_BTKD_Login" contextName="Default" dataPackage="_Yz99sMN1Ee-SIsx_MMkrZA _Yz99scN1Ee-SIsx_MMkrZA _Yz99ssN1Ee-SIsx_MMkrZA _Yz99s8N1Ee-SIsx_MMkrZA _Yz99tMN1Ee-SIsx_MMkrZA _Yz99tcN1Ee-SIsx_MMkrZA _Yz99tsN1Ee-SIsx_MMkrZA _Yz99t8N1Ee-SIsx_MMkrZA _Yz99uMN1Ee-SIsx_MMkrZA _Yz99ucN1Ee-SIsx_MMkrZA _Yz99usN1Ee-SIsx_MMkrZA _Yz99u8N1Ee-SIsx_MMkrZA _Yz99vMN1Ee-SIsx_MMkrZA _Yz99vcN1Ee-SIsx_MMkrZA _Yz99vsN1Ee-SIsx_MMkrZA _Yz99v8N1Ee-SIsx_MMkrZA _Yz99wMN1Ee-SIsx_MMkrZA _Yz99wcN1Ee-SIsx_MMkrZA _Yz99wsN1Ee-SIsx_MMkrZA _Yz99w8N1Ee-SIsx_MMkrZA _Yz99xMN1Ee-SIsx_MMkrZA _Yz99xcN1Ee-SIsx_MMkrZA _Yz99xsN1Ee-SIsx_MMkrZA _Yz99x8N1Ee-SIsx_MMkrZA _Yz99yMN1Ee-SIsx_MMkrZA _Yz99ycN1Ee-SIsx_MMkrZA _Yz99ysN1Ee-SIsx_MMkrZA _Yz99y8N1Ee-SIsx_MMkrZA _Yz99zMN1Ee-SIsx_MMkrZA _Yz99zcN1Ee-SIsx_MMkrZA _Yz99zsN1Ee-SIsx_MMkrZA _Yz99z8N1Ee-SIsx_MMkrZA _Yz990MN1Ee-SIsx_MMkrZA _Yz990cN1Ee-SIsx_MMkrZA _Yz990sN1Ee-SIsx_MMkrZA _Yz9908N1Ee-SIsx_MMkrZA _Yz991MN1Ee-SIsx_MMkrZA _Yz991cN1Ee-SIsx_MMkrZA _Yz991sN1Ee-SIsx_MMkrZA _Yz9918N1Ee-SIsx_MMkrZA _Yz992MN1Ee-SIsx_MMkrZA _Yz992cN1Ee-SIsx_MMkrZA _Yz992sN1Ee-SIsx_MMkrZA _Yz9928N1Ee-SIsx_MMkrZA _Yz993MN1Ee-SIsx_MMkrZA _Yz993cN1Ee-SIsx_MMkrZA _Yz993sN1Ee-SIsx_MMkrZA _Yz9938N1Ee-SIsx_MMkrZA _Yz994MN1Ee-SIsx_MMkrZA _Yz994cN1Ee-SIsx_MMkrZA _Yz994sN1Ee-SIsx_MMkrZA _Yz9948N1Ee-SIsx_MMkrZA _Yz995MN1Ee-SIsx_MMkrZA _Yz995cN1Ee-SIsx_MMkrZA _Yz995sN1Ee-SIsx_MMkrZA _Yz9958N1Ee-SIsx_MMkrZA _Yz996MN1Ee-SIsx_MMkrZA _Yz996cN1Ee-SIsx_MMkrZA _Yz996sN1Ee-SIsx_MMkrZA _Yz9968N1Ee-SIsx_MMkrZA _Yz997MN1Ee-SIsx_MMkrZA _Yz997cN1Ee-SIsx_MMkrZA _Yz997sN1Ee-SIsx_MMkrZA _Yz9978N1Ee-SIsx_MMkrZA _Yz998MN1Ee-SIsx_MMkrZA _Yz998cN1Ee-SIsx_MMkrZA _Yz998sN1Ee-SIsx_MMkrZA _Yz9988N1Ee-SIsx_MMkrZA _Yz999MN1Ee-SIsx_MMkrZA _Yz999cN1Ee-SIsx_MMkrZA _Yz999sN1Ee-SIsx_MMkrZA _Yz9998N1Ee-SIsx_MMkrZA _Yz99-MN1Ee-SIsx_MMkrZA _Yz99-cN1Ee-SIsx_MMkrZA _Yz99-sN1Ee-SIsx_MMkrZA _Yz99-8N1Ee-SIsx_MMkrZA _Yz99_MN1Ee-SIsx_MMkrZA _Yz99_cN1Ee-SIsx_MMkrZA _Yz99_sN1Ee-SIsx_MMkrZA _Yz99_8N1Ee-SIsx_MMkrZA _Yz9-AMN1Ee-SIsx_MMkrZA _Yz9-AcN1Ee-SIsx_MMkrZA _Yz9-AsN1Ee-SIsx_MMkrZA _Yz9-A8N1Ee-SIsx_MMkrZA _Yz9-BMN1Ee-SIsx_MMkrZA _Yz9-BcN1Ee-SIsx_MMkrZA _Yz9-BsN1Ee-SIsx_MMkrZA _Yz9-B8N1Ee-SIsx_MMkrZA _Yz9-CMN1Ee-SIsx_MMkrZA _Yz9-CcN1Ee-SIsx_MMkrZA _Yz9-CsN1Ee-SIsx_MMkrZA _Yz9-C8N1Ee-SIsx_MMkrZA _Yz9-DMN1Ee-SIsx_MMkrZA _Yz9-DcN1Ee-SIsx_MMkrZA _Yz9-DsN1Ee-SIsx_MMkrZA _Yz9-D8N1Ee-SIsx_MMkrZA _Yz9-EMN1Ee-SIsx_MMkrZA" dbVersionString="ORACLE_18" id="_Q6U9YMN0Ee-SIsx_MMkrZA" label="BTKD" name="BTKD" supportNLS="false" xmi:id="_kwkIAMN0Ee-SIsx_MMkrZA">
+    <taggedValue tag="Is Conn Need Reload" value="false" xmi:id="_kwkIAcN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="package filter" value="" xmi:id="_kxbDoMN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Status" value="" xmi:id="_kxiYYMN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Version" value="0.1" xmi:id="_kxiYYcN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Purpose" value="" xmi:id="_kxiYYsN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Description" value="" xmi:id="_kxiYY8N0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Author" value="" xmi:id="_kxiYZMN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="otherParameter" xmi:id="_kxiYZcN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB ProductName" value="Oracle" xmi:id="_kx49sMN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB ProductVersion" value="Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production&#10;Version 19.3.0.0.0" xmi:id="_kx49scN0Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB IdentifierQuoteString" value="&quot;" xmi:id="_kx49ssN0Ee-SIsx_MMkrZA"/>
+    <parameters key="CONN_PARA_KEY_USERNAME" value="context.BTKD_Login" xmi:id="_kwkIAsN0Ee-SIsx_MMkrZA"/>
+    <parameters key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value="" xmi:id="_U52RgMN1Ee-SIsx_MMkrZA"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ACHATS_BTK" xmi:id="_Yz99sMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="AHMED" xmi:id="_Yz99scN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="AKID" xmi:id="_Yz99ssN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="AMIRA" xmi:id="_Yz99s8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ANONYMOUS" xmi:id="_Yz99tMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="APPQOSSYS" xmi:id="_Yz99tcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="AUDSYS" xmi:id="_Yz99tsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="AUK_SCHEMA_MDV" xmi:id="_Yz99t8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BANK" xmi:id="_Yz99uMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BDBTK" xmi:id="_Yz99ucN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BEN_MOUSSA" xmi:id="_Yz99usN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BFICMP" xmi:id="_Yz99u8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BILEL_JARRAYA" xmi:id="_Yz99vMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="BTKDOC" xmi:id="_Yz99vcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="C##_DP_USER" xmi:id="_Yz99vsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="CIBCT" xmi:id="_Yz99v8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="CTAF" xmi:id="_Yz99wMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="CTXSYS" xmi:id="_Yz99wcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DBSFWUSER" xmi:id="_Yz99wsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DBSNMP" xmi:id="_Yz99w8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DEBLOQUER_USER" xmi:id="_Yz99xMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DIP" xmi:id="_Yz99xcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DVF" xmi:id="_Yz99xsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="DVSYS" xmi:id="_Yz99x8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="FAKHRI" xmi:id="_Yz99yMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GEDACHATS" xmi:id="_Yz99ycN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GEDBTK" xmi:id="_Yz99ysN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GGSYS" xmi:id="_Yz99y8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GSMADMIN_INTERNAL" xmi:id="_Yz99zMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GSMCATUSER" xmi:id="_Yz99zcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="GSMUSER" xmi:id="_Yz99zsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HABIB" xmi:id="_Yz99z8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HAMZA_HOSNI" xmi:id="_Yz990MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HDESK" xmi:id="_Yz990cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HELMI_DALY" xmi:id="_Yz990sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HICHEM_MANAI" xmi:id="_Yz9908N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="HOSNI_HANAFI" xmi:id="_Yz991MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="IMEN_AYARI" xmi:id="_Yz991cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="IMMOS_BTK" xmi:id="_Yz991sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="INS_BKBCTRV" xmi:id="_Yz9918N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="INTRAW_58_CLD_01" xmi:id="_Yz992MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="INTRAW_58_JOB_01" xmi:id="_Yz992cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="INTRAW_58_RE_01" xmi:id="_Yz992sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="JSKANDER" xmi:id="_Yz9928N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="LBACSYS" xmi:id="_Yz993MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="LUMIERE" xmi:id="_Yz993cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MAHER" xmi:id="_Yz993sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MARIEM_AYEDI" xmi:id="_Yz9938N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MAROUA_CHATTI" xmi:id="_Yz994MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MAXPATROLDB" xmi:id="_Yz994cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MDDATA" xmi:id="_Yz994sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MDSYS" xmi:id="_Yz9948N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="MEHDI_NABI" xmi:id="_Yz995MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="NCRSD" xmi:id="_Yz995cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="OJVMSYS" xmi:id="_Yz995sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="OLAPSYS" xmi:id="_Yz9958N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ORACLE_OCM" xmi:id="_Yz996MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ORDDATA" xmi:id="_Yz996cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ORDPLUGINS" xmi:id="_Yz996sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="ORDSYS" xmi:id="_Yz9968N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="OUTLN" xmi:id="_Yz997MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="PDBADMIN" xmi:id="_Yz997cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="PRDINF" xmi:id="_Yz997sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="RAWBANK_ST" xmi:id="_Yz9978N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="RAWBANK_58_CLD_01" xmi:id="_Yz998MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="RAWBANK_58_JOB_01" xmi:id="_Yz998cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="RAWBANK_58_RE_01" xmi:id="_Yz998sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="REMOTE_SCHEDULER_AGENT" xmi:id="_Yz9988N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SAIDA_TRABELSI" xmi:id="_Yz999MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SAMIRHAKIRI" xmi:id="_Yz999cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="S_HARBAOUI" xmi:id="_Yz999sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SI_INFORMTN_SCHEMA" xmi:id="_Yz9998N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SLDCPT" xmi:id="_Yz99-MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SLEAD" xmi:id="_Yz99-cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SOUHAIB" xmi:id="_Yz99-sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYS" xmi:id="_Yz99-8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYSBACKUP" xmi:id="_Yz99_MN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYSDG" xmi:id="_Yz99_cN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYSKM" xmi:id="_Yz99_sN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYSRAC" xmi:id="_Yz99_8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYSTEM" xmi:id="_Yz9-AMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="SYS$UMF" xmi:id="_Yz9-AcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="TAIMA_RAHAL" xmi:id="_Yz9-AsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="TFJ" xmi:id="_Yz9-A8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="THOURAYA" xmi:id="_Yz9-BMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="TOILLETAGE" xmi:id="_Yz9-BcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UP_BCICLI" xmi:id="_Yz9-BsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UP_BKCLI" xmi:id="_Yz9-B8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UP_BKDFICLI" xmi:id="_Yz9-CMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UP_BKVIRM" xmi:id="_Yz9-CcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UPD_NOMENC" xmi:id="_Yz9-CsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UP_MOCA_TPE" xmi:id="_Yz9-C8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="UPTE" xmi:id="_Yz9-DMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="WICEM_DARDOURI" xmi:id="_Yz9-DcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="WMSYS" xmi:id="_Yz9-DsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="XDB" xmi:id="_Yz9-D8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_kwkIAMN0Ee-SIsx_MMkrZA" name="XS$NULL" xmi:id="_Yz9-EMN1Ee-SIsx_MMkrZA"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_3ac1fc34-791d-4011-a6e2-bd74c88321cc"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>ktjM4+gv53yE0OkHztmH/vKxph6xKlOdDG/4u/pIqJTnYPAj7NFVN3QOWYlO4MLm5ji10WfjjHo7&#13;
+cPg0o3TZdQ==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_f3068b11-6f83-4e9d-86ea-f90488fa0e47"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>Il+7XF96eyI0oNmByF/Em9x3X4ik/cQRFMHvjdaC77P7X1u0O26/M1i6SWEECyVrQqn6hwSTWXw6&#13;
+CGup/TRgXQ==</DigestValue></Reference></SignedInfo><SignatureValue>L/kZIVPSU0/9grAsNKkosBJlDJcI1N93A0wZ7leW/+CMjRgDjVhVrHBkqIK03qdnBh9DtngEBqhq&#13;
+QA2eXmZCsCjEuD7E0dkIDfkMgmvIzM4dDa/iw/0y82uKEE5RF8MrqzFA7HvIugD9FmrLgcrXdq37&#13;
+LtQZ30iLSPJOOTrIgIJPz34aqCJaEC95yr03ybNDhL/T1EyqZbCQS0VbDEAJm7CWx5qKjBeaJvAt&#13;
+ENwzXXRBM5cUsrMUPuMv5XmoAhT3DsuLKKXdlGrKqJdYTX4m7tgM6IObE97Xk72cIeFP1BroGomt&#13;
+K7rwsK1s8g0/ehWPm61lc6BF8osUGX4INyRDYw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_f3068b11-6f83-4e9d-86ea-f90488fa0e47" Target="#_3ac1fc34-791d-4011-a6e2-bd74c88321cc"><Timestamp>2026-12-24 08:45:15</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

@@ -1,0 +1,73 @@
+package routines;
+import java.util.Arrays;
+
+/*
+ * user specification: the function's comment should contain keys as follows: 1. write about the function's comment.but
+ * it must be before the "{talendTypes}" key.
+ * 
+ * 2. {talendTypes} 's value must be talend Type, it is required . its value should be one of: String, char | Character,
+ * long | Long, int | Integer, boolean | Boolean, byte | Byte, Date, double | Double, float | Float, Object, short |
+ * Short
+ * 
+ * 3. {Category} define a category for the Function. it is required. its value is user-defined .
+ * 
+ * 4. {param} 's format is: {param} <type>[(<default value or closed list values>)] <name>[ : <comment>]
+ * 
+ * <type> 's value should be one of: string, int, list, double, object, boolean, long, char, date. <name>'s value is the
+ * Function's parameter name. the {param} is optional. so if you the Function without the parameters. the {param} don't
+ * added. you can have many parameters for the Function.
+ * 
+ * 5. {example} gives a example for the Function. it is optional.
+ */
+public class DynamicConcatenate_Fields_V2 {
+	public static String getDynamicRow(Object tMapOut, java.lang.reflect.Field fields[], String fieldSeparator, String[] excludeFields) {
+	    StringBuilder outString = new StringBuilder();
+
+	    for (java.lang.reflect.Field field : fields) {
+	        try {
+	            int modifiers = field.getModifiers();
+	            if (!java.lang.reflect.Modifier.isStatic(modifiers) && !java.lang.reflect.Modifier.isFinal(modifiers)) {
+	                field.setAccessible(true);
+
+	                String fieldName = field.getName();
+
+	                // Skip system-generated or key-related fields
+	                if (fieldName.startsWith("commonByteArray")
+	                        || fieldName.equals("DEFAULT_HASHCODE")
+	                        || fieldName.equals("PRIME")
+	                        || fieldName.equals("hashCode")
+	                        || fieldName.equals("hashCodeDirty")
+	                        || fieldName.equals("loopKey")) {
+	                    continue;
+	                }
+
+	                // Skip fields in the exclude list
+	                if (excludeFields != null && Arrays.asList(excludeFields).contains(fieldName)) {
+	                    continue;
+	                }
+
+	                Object value = field.get(tMapOut);
+
+	                if (value != null && value.getClass().isArray() && value.getClass().getComponentType() == byte.class) {
+	                    String byteArrayString = Arrays.toString((byte[]) value);
+	                    if (outString.length() == 0) {
+	                        outString.append(byteArrayString);
+	                    } else {
+	                        outString.append(fieldSeparator).append(byteArrayString);
+	                    }
+	                } else {
+	                    String fieldValue = (value != null) ? value.toString() : "";
+	                    if (outString.length() == 0) {
+	                        outString.append(fieldValue);
+	                    } else {
+	                        outString.append(fieldSeparator).append(fieldValue);
+	                    }
+	                }
+	            }
+	        } catch (IllegalAccessException e) {
+	            e.printStackTrace();
+	        }
+	    }
+	    return outString.toString();
+	}
+}

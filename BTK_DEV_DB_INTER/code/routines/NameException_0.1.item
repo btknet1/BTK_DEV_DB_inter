@@ -1,0 +1,61 @@
+package routines;
+
+public class NameException {
+
+    public static String formatException(String name) {
+
+        if (name == null) {
+            return null;
+        }
+
+        // Nettoyage des espaces
+        name = name.trim().replaceAll("\\s+", " ");
+
+        if (name.isEmpty()) {
+            return "";
+        }
+
+        String[] parts = name.split(" ");
+
+        // Si moins de 3 mots, on ne change rien
+        if (parts.length < 3) {
+            return name;
+        }
+
+        /*
+         * Cas:
+         *
+         * BAHJA EL ASMER
+         * BASMA EL AOUINI
+         *
+         * Résultat:
+         *
+         * EL ASMER BAHJA
+         * EL AOUINI BASMA
+         */
+
+        if (parts[1].equalsIgnoreCase("EL")) {
+
+            StringBuilder result = new StringBuilder();
+
+            // EL + NOM
+            for (int i = 1; i < parts.length; i++) {
+
+                if (i > 1) {
+                    result.append(" ");
+                }
+
+                result.append(parts[i].toUpperCase());
+            }
+
+            // Prénom
+            result.append(" ");
+            result.append(parts[0].toUpperCase());
+
+            return result.toString();
+        }
+
+        // Aucun cas exceptionnel détecté
+        return name;
+    }
+}

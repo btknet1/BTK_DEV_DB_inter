@@ -1,0 +1,211 @@
+{
+  "itemId" : "_6AEHIM6iEe-BIaVxzOc0_A",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_YjEa8MN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_YjQoM8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_AdditionalParams"
+    }, {
+      "id" : "_YjQoN8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Login"
+    }, {
+      "id" : "_YjQoNsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Password"
+    }, {
+      "id" : "_YjQoMsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Port"
+    }, {
+      "id" : "_YjQoMcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Schema"
+    }, {
+      "id" : "_YjQoNMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Server"
+    }, {
+      "id" : "_YjQoNcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_ServiceName"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_bYnEs8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_bYnEt8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    }, {
+      "id" : "_bYnEtsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_bYnEssN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_bYnEscN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_bYnEtMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_bYnEtcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_msFV4HfiEe6sxNeOCipEIA",
+    "parameterList" : [ {
+      "id" : "_gKSgIInmEe6EDYU5tqljEA",
+      "name" : "Frequency"
+    }, {
+      "id" : "_T3fVALfiEe-MedmLw7qpLg",
+      "name" : "ParamFile"
+    }, {
+      "id" : "_kA8-EIOjEe6EDYU5tqljEA",
+      "name" : "ParamFolder"
+    }, {
+      "id" : "_mse-gHfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolder"
+    }, {
+      "id" : "_mse-gXfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolderTypeLoad"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_YjEa8MN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_YjQoM8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_AdditionalParams"
+    }, {
+      "id" : "_YjQoN8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Login"
+    }, {
+      "id" : "_YjQoNsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Password"
+    }, {
+      "id" : "_YjQoMsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Port"
+    }, {
+      "id" : "_YjQoMcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Schema"
+    }, {
+      "id" : "_YjQoNMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Server"
+    }, {
+      "id" : "_YjQoNcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_ServiceName"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qq8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qr8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    }, {
+      "id" : "_py_qrsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qqsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qqcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qrMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qrcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_msFV4HfiEe6sxNeOCipEIA",
+    "parameterList" : [ {
+      "id" : "_gKSgIInmEe6EDYU5tqljEA",
+      "name" : "Frequency"
+    }, {
+      "id" : "_T3fVALfiEe-MedmLw7qpLg",
+      "name" : "ParamFile"
+    }, {
+      "id" : "_kA8-EIOjEe6EDYU5tqljEA",
+      "name" : "ParamFolder"
+    }, {
+      "id" : "_mse-gHfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolder"
+    }, {
+      "id" : "_mse-gXfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolderTypeLoad"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_YjEa8MN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_mUnfQ8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_AdditionalParams"
+    }, {
+      "id" : "_mUnfR8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Login"
+    }, {
+      "id" : "_mUnfRsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Password"
+    }, {
+      "id" : "_mUnfQsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Port"
+    }, {
+      "id" : "_mUnfQcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Schema"
+    }, {
+      "id" : "_mUnfRMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_Server"
+    }, {
+      "id" : "_mUnfRcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BTKD_ServiceName"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qo8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qp8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    }, {
+      "id" : "_py_qpsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qosN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qocN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qpMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qpcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_msFV4HfiEe6sxNeOCipEIA",
+    "parameterList" : [ {
+      "id" : "_gKSgIInmEe6EDYU5tqljEA",
+      "name" : "Frequency"
+    }, {
+      "id" : "_T3fVALfiEe-MedmLw7qpLg",
+      "name" : "ParamFile"
+    }, {
+      "id" : "_kA8-EIOjEe6EDYU5tqljEA",
+      "name" : "ParamFolder"
+    }, {
+      "id" : "_mse-gHfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolder"
+    }, {
+      "id" : "_mse-gXfiEe6sxNeOCipEIA",
+      "name" : "QueriesFolderTypeLoad"
+    } ]
+  } ]
+}

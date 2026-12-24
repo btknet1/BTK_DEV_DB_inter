@@ -1,0 +1,128 @@
+package routines;
+
+import java.util.Calendar;
+import java.util.Date;
+
+public class DateUtils {
+    
+	public static class DateDTO {
+		 public java.util.Date date;
+		    public String dateStr;
+
+		    public DateDTO(java.util.Date date, String dateStr){
+		        this.date = date;
+		        this.dateStr = dateStr;
+		    }
+
+		    @Override
+		    public String toString() {
+		        return dateStr;  // ou: return dateStr + " (" + date + ")";
+		    }
+	}
+	
+    // Méthode pour ajuster l'heure d'une Date à 00:00:00
+    public static Date setMidnight(Date inputDate) {
+        
+        Calendar cal = Calendar.getInstance();
+        cal.setTime(inputDate);
+        
+       
+        cal.set(Calendar.HOUR_OF_DAY, 0);
+        cal.set(Calendar.MINUTE, 0);
+        cal.set(Calendar.SECOND, 0);
+        cal.set(Calendar.MILLISECOND, 0);
+        
+        
+        return cal.getTime();
+    }
+    
+    public static java.util.List<java.util.Date> getFirstDaysOfMonths(java.util.Date startDate, java.util.Date endDate) {
+
+        java.util.List<java.util.Date> result = new java.util.ArrayList<>();
+
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+        cal.setTime(startDate);
+
+        // Se positionner au 1er jour du mois
+        cal.set(java.util.Calendar.DAY_OF_MONTH, 1);
+
+        while (!cal.getTime().after(endDate)) {
+            result.add(cal.getTime());
+            cal.add(java.util.Calendar.MONTH, 1);
+        }
+
+        return result;
+    }
+    
+    public static java.util.List<String> getFirstDaysOfMonthsAsString(java.util.Date startDate,java.util.Date endDate,String dateFormat) {
+
+        java.util.List<String> result = new java.util.ArrayList<>();
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+        cal.setTime(startDate);
+
+        // Se positionner au 1er jour du mois
+        cal.set(java.util.Calendar.DAY_OF_MONTH, 1);
+
+        // Formateur de date
+        java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat(dateFormat);
+
+        while (!cal.getTime().after(endDate)) {
+            result.add(sdf.format(cal.getTime())); // ajouter la date formatée
+            cal.add(java.util.Calendar.MONTH, 1); // passer au mois suivant
+        }
+
+        return result;
+    }
+    
+    public static java.util.List<DateDTO> getFirstDaysOfMonthsDTO(java.util.Date startDate,java.util.Date endDate,String dateFormat) {
+        
+    	java.util.List<DateDTO> result = new java.util.ArrayList<>();
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+        cal.setTime(startDate);
+        cal.set(java.util.Calendar.DAY_OF_MONTH, 1);
+
+        java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat(dateFormat);
+
+        while(!cal.getTime().after(endDate)){
+            result.add(new DateDTO(cal.getTime(), sdf.format(cal.getTime())));
+            cal.add(java.util.Calendar.MONTH, 1);
+        }
+
+        return result;
+    }
+    
+    public static java.util.List<DateDTO> getLastDaysOfMonthsDTO(java.util.Date startDate, java.util.Date endDate, String dateFormat) {
+
+        java.util.List<DateDTO> result = new java.util.ArrayList<>();
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+        cal.setTime(startDate);
+        cal.set(java.util.Calendar.DAY_OF_MONTH, 1);  // Start at the first day of the month
+
+        java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat(dateFormat);
+
+        while(!cal.getTime().after(endDate)){
+            // Set the calendar to the last day of the current month
+            cal.set(java.util.Calendar.DAY_OF_MONTH, cal.getActualMaximum(java.util.Calendar.DAY_OF_MONTH));
+
+            result.add(new DateDTO(cal.getTime(), sdf.format(cal.getTime())));
+            
+            // Move to the next month
+            cal.add(java.util.Calendar.MONTH, 1);
+            cal.set(java.util.Calendar.DAY_OF_MONTH, 1);  // Reset to the first day of the next month
+        }
+
+        return result;
+    }
+    
+    public static java.util.Date getFirstDayOfCurrentYear(String dateFormat) {
+        // Get the current date
+        java.util.Calendar cal = java.util.Calendar.getInstance();
+
+        // Set the calendar to the first day of the current year
+        cal.set(java.util.Calendar.MONTH, java.util.Calendar.JANUARY);
+        cal.set(java.util.Calendar.DAY_OF_MONTH, 1);
+
+        // Return the Date object directly (without formatting into a DateDTO)
+        return cal.getTime();
+    }
+}

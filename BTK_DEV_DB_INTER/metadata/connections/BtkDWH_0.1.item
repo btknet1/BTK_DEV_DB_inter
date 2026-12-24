@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:DatabaseConnection AdditionalParams="context.connection_BtkDWH_AdditionalParams" ContextId="_2EClgMN1Ee-SIsx_MMkrZA" ContextMode="true" DatabaseType="Oracle with service name" DatasourceName="" DbmsId="oracle_id" DriverClass="oracle.jdbc.OracleDriver" FileFieldName="" NullChar="" Password="context.connection_BtkDWH_Password" Port="context.connection_BtkDWH_Port" ProductId="ORACLE" SID="context.connection_BtkDWH_ServiceName" SQLMode="false" ServerName="context.connection_BtkDWH_Server" SqlSynthax="" StandardSQL="true" StringQuote="" URL="jdbc:oracle:thin:@(description=(address=(protocol=tcp)(host=10.240.107.80)(port=1521))(connect_data=(service_name=PDBBTK.BTKD.LOCAL)))" UiSchema="context.connection_BtkDWH_Schema" Username="context.connection_BtkDWH_Login" contextName="Default" dataPackage="_2SdcAMN1Ee-SIsx_MMkrZA _2SdcAcN1Ee-SIsx_MMkrZA _2SdcAsN1Ee-SIsx_MMkrZA _2SdcA8N1Ee-SIsx_MMkrZA _2SdcBMN1Ee-SIsx_MMkrZA _2SdcBcN1Ee-SIsx_MMkrZA _2SdcBsN1Ee-SIsx_MMkrZA _2SdcB8N1Ee-SIsx_MMkrZA _2SdcCMN1Ee-SIsx_MMkrZA _2SdcCcN1Ee-SIsx_MMkrZA _2SdcCsN1Ee-SIsx_MMkrZA _2SdcC8N1Ee-SIsx_MMkrZA _2SdcDMN1Ee-SIsx_MMkrZA _2SdcDcN1Ee-SIsx_MMkrZA _2SdcDsN1Ee-SIsx_MMkrZA _2SdcD8N1Ee-SIsx_MMkrZA _2SdcEMN1Ee-SIsx_MMkrZA _2SdcEcN1Ee-SIsx_MMkrZA _2SdcEsN1Ee-SIsx_MMkrZA _2SdcE8N1Ee-SIsx_MMkrZA _2SdcFMN1Ee-SIsx_MMkrZA _2SdcFcN1Ee-SIsx_MMkrZA _2SdcFsN1Ee-SIsx_MMkrZA _2SdcF8N1Ee-SIsx_MMkrZA _2SdcGMN1Ee-SIsx_MMkrZA _2SdcGcN1Ee-SIsx_MMkrZA _2SdcGsN1Ee-SIsx_MMkrZA _2SdcG8N1Ee-SIsx_MMkrZA _2SdcHMN1Ee-SIsx_MMkrZA _2SdcHcN1Ee-SIsx_MMkrZA _2SdcHsN1Ee-SIsx_MMkrZA _2SdcH8N1Ee-SIsx_MMkrZA _2SdcIMN1Ee-SIsx_MMkrZA _2SdcIcN1Ee-SIsx_MMkrZA _2SdcIsN1Ee-SIsx_MMkrZA _2SdcI8N1Ee-SIsx_MMkrZA _2SdcJMN1Ee-SIsx_MMkrZA" dbVersionString="ORACLE_18" id="_sDUHcMN1Ee-SIsx_MMkrZA" label="BtkDWH" name="BtkDWH" supportNLS="false" xmi:id="_2RGxIMN1Ee-SIsx_MMkrZA">
+    <taggedValue tag="Is Conn Need Reload" value="false" xmi:id="_2RGxIcN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="package filter" value="" xmi:id="_2RoVkMN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Status" value="" xmi:id="_2RoVkcN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Version" value="0.1" xmi:id="_2RoVksN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Purpose" value="" xmi:id="_2RoVk8N1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Description" value="" xmi:id="_2RoVlMN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="Author" value="" xmi:id="_2RoVlcN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="otherParameter" xmi:id="_2RoVlsN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB ProductName" value="Oracle" xmi:id="_2SAwEMN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB ProductVersion" value="Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production&#10;Version 19.3.0.0.0" xmi:id="_2SAwEcN1Ee-SIsx_MMkrZA"/>
+    <taggedValue tag="DB IdentifierQuoteString" value="&quot;" xmi:id="_2SAwEsN1Ee-SIsx_MMkrZA"/>
+    <parameters key="CONN_PARA_KEY_USERNAME" value="context.BtkDWH_Login" xmi:id="_2RGxIsN1Ee-SIsx_MMkrZA"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="ANONYMOUS" xmi:id="_2SdcAMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="APPQOSSYS" xmi:id="_2SdcAcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="AUDSYS" xmi:id="_2SdcAsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="CTXSYS" xmi:id="_2SdcA8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DBSFWUSER" xmi:id="_2SdcBMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DBSNMP" xmi:id="_2SdcBcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DIP" xmi:id="_2SdcBsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DVF" xmi:id="_2SdcB8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DVSYS" xmi:id="_2SdcCMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="DWH" xmi:id="_2SdcCcN1Ee-SIsx_MMkrZA">
+    <ownedElement id="_BEuvIJ1BEfG9E7XjklfEXQ" label="TEST_FAIT_SICAV" name="TEST_FAIT_SICAV" tableType="TABLE" xmi:id="_BExycJ1BEfG9E7XjklfEXQ" xsi:type="relational:TdTable">
+      <feature label="CODE_TR_SICAV" length="20" name="CODE_TR_SICAV" nullable="false" sourceType="VARCHAR2" talendType="id_String" xmi:id="_BExycZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExycp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyc51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" numericPrecisionRadix="10" xmi:id="_BExydJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="TYPE_TITRE" length="20" name="TYPE_TITRE" sourceType="VARCHAR2" talendType="id_String" xmi:id="_BExydZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExydp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyd51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExyeJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="TYPE_OPERATION" length="30" name="TYPE_OPERATION" sourceType="VARCHAR2" talendType="id_String" xmi:id="_BExyeZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExyep1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExye51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExyfJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="DATE_OPERATION" length="7" name="DATE_OPERATION" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_BExyfZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExyfp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyf51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExygJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="NUMERO_OPERATION" length="38" name="NUMERO_OPERATION" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BExygZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExygp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyg51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExyhJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="QUANTITE_OPERATION" length="38" name="QUANTITE_OPERATION" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BExyhZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExyhp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyh51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExyiJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="COURS_OPERATION" length="126" name="COURS_OPERATION" sourceType="FLOAT" talendType="id_Float" xmi:id="_BExyiZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExyip1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyi51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="6" name="FLOAT" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExyjJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="MONTANT_OPERATION" length="126" name="MONTANT_OPERATION" sourceType="FLOAT" talendType="id_Float" xmi:id="_BExyjZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExyjp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyj51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="6" name="FLOAT" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExykJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="QUANTITE_STOCK" length="38" name="QUANTITE_STOCK" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BExykZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExykp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyk51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExylJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="VALEUR_STOCK" length="126" name="VALEUR_STOCK" sourceType="FLOAT" talendType="id_Float" xmi:id="_BExylZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExylp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExyl51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="6" name="FLOAT" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExymJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="PRIX_UNITAIRE_STOCK" length="38" name="PRIX_UNITAIRE_STOCK" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BExymZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BExymp1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BExym51BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BExynJ1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="SK_CLIENT" length="38" name="SK_CLIENT" nullable="false" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BExynZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BEyZgJ1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BEyZgZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" numericPrecisionRadix="10" xmi:id="_BEyZgp1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="CONCATENATEDFIELDS" length="120" name="CONCATENATEDFIELDS" sourceType="VARCHAR2" talendType="id_String" xmi:id="_BEyZg51BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BEyZhJ1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BEyZhZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BEyZhp1BEfG9E7XjklfEXQ"/>
+      </feature>
+      <feature label="CRC" length="30" name="CRC" sourceType="NUMBER" talendType="id_BigDecimal" xmi:id="_BEyZh51BEfG9E7XjklfEXQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_BEyZiJ1BEfG9E7XjklfEXQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_BEyZiZ1BEfG9E7XjklfEXQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="2" name="NUMBER" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_BEyZip1BEfG9E7XjklfEXQ"/>
+      </feature>
+    </ownedElement>
+    <ownedElement id="_eQrFgKuSEfGPcPX8lm3EGQ" label="REFERENTIEL_EMPLOYES" name="REFERENTIEL_EMPLOYES" tableType="TABLE" xmi:id="_eQs6sKuSEfGPcPX8lm3EGQ" xsi:type="relational:TdTable">
+      <feature key="true" label="MATRICULE" length="50" name="MATRICULE" nullable="false" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6sauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6squSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6s6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" numericPrecisionRadix="10" xmi:id="_eQs6tKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="MAIL" length="150" name="MAIL" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6tauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6tquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6t6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6uKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="NOM_PRENOM" length="150" name="NOM_PRENOM" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6uauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6uquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6u6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6vKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="DEPARTEMENT" length="150" name="DEPARTEMENT" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6vauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6vquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6v6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6wKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="POSTE" length="150" name="POSTE" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6wauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6wquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6w6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6xKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="NIVEAU_1" length="150" name="NIVEAU_1" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6xauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6xquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6x6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6yKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="NIVEAU_2" length="150" name="NIVEAU_2" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6yauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6yquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6y6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs6zKuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="NIVEAU_3" length="150" name="NIVEAU_3" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs6zauSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs6zquSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs6z6uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs60KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="NIVEAU_4" length="150" name="NIVEAU_4" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs60auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs60quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs606uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs61KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature key="true" label="CREATE_AT" length="7" name="CREATE_AT" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_eQs61auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs61quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs616uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" numericPrecisionRadix="10" xmi:id="_eQs62KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="DATE_EMBAUCHE" length="7" name="DATE_EMBAUCHE" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_eQs62auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs62quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs626uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs63KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="FIN_CONTRAT" length="7" name="FIN_CONTRAT" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_eQs63auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs63quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs636uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs64KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="STATU_2" length="150" name="STATU_2" sourceType="VARCHAR2" talendType="id_String" xmi:id="_eQs64auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs64quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs646uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="12" name="VARCHAR2" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs65KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="END_AT" length="7" name="END_AT" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_eQs65auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs65quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs656uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs66KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+      <feature label="DATE_EFFET" length="7" name="DATE_EFFET" pattern="&quot;dd-MM-yyyy&quot;" sourceType="DATE" talendType="id_Date" xmi:id="_eQs66auSEfGPcPX8lm3EGQ" xsi:type="relational:TdColumn">
+        <taggedValue tag="Comment" value="" xmi:id="_eQs66quSEfGPcPX8lm3EGQ"/>
+        <initialValue language="COLUMN_DEF" xmi:id="_eQs666uSEfGPcPX8lm3EGQ" xsi:type="relational:TdExpression"/>
+        <sqlDataType javaDataType="93" name="DATE" nullable="columnNullable" numericPrecisionRadix="10" xmi:id="_eQs67KuSEfGPcPX8lm3EGQ"/>
+      </feature>
+    </ownedElement>
+  </orgomg.cwm.resource.relational:Schema>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="GGSYS" xmi:id="_2SdcCsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="GSMADMIN_INTERNAL" xmi:id="_2SdcC8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="GSMCATUSER" xmi:id="_2SdcDMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="GSMUSER" xmi:id="_2SdcDcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="LBACSYS" xmi:id="_2SdcDsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="MDDATA" xmi:id="_2SdcD8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="MDSYS" xmi:id="_2SdcEMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="OJVMSYS" xmi:id="_2SdcEcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="OLAPSYS" xmi:id="_2SdcEsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="ORACLE_OCM" xmi:id="_2SdcE8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="ORDDATA" xmi:id="_2SdcFMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="ORDPLUGINS" xmi:id="_2SdcFcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="ORDSYS" xmi:id="_2SdcFsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="OUTLN" xmi:id="_2SdcF8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="PDBADMIN" xmi:id="_2SdcGMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="REMOTE_SCHEDULER_AGENT" xmi:id="_2SdcGcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SI_INFORMTN_SCHEMA" xmi:id="_2SdcGsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYS" xmi:id="_2SdcG8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYSBACKUP" xmi:id="_2SdcHMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYSDG" xmi:id="_2SdcHcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYSKM" xmi:id="_2SdcHsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYSRAC" xmi:id="_2SdcH8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYSTEM" xmi:id="_2SdcIMN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="SYS$UMF" xmi:id="_2SdcIcN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="WMSYS" xmi:id="_2SdcIsN1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="XDB" xmi:id="_2SdcI8N1Ee-SIsx_MMkrZA"/>
+  <orgomg.cwm.resource.relational:Schema dataManager="_2RGxIMN1Ee-SIsx_MMkrZA" name="XS$NULL" xmi:id="_2SdcJMN1Ee-SIsx_MMkrZA"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_bb379029-1aba-4976-b3e4-add894e8505f"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>AP/ODh4VQb3M7XmwOMgUAU0JZS59nZPp3GqoTQNiO1bGW0CCUtyr8hOP1HZtsn/2cdsn98DBWpu5&#13;
+ZY9pVkCX9g==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_4a1d31a8-1b0d-4b97-a535-1c99960df828"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>C7rHqMPRJmQz+Vf7E4+rV5Gzea+Q23/BB7jYkW9eQpSkLt4Mii1gHxzhImq3wIsyHk6IlCBiq2d0&#13;
+fuF0OAUHKw==</DigestValue></Reference></SignedInfo><SignatureValue>o4qkAouhKDNF8Vcv7FNb9kOENj+Pu+IAm+6Xvp6xbTE8Pfl2lTMdTH4JLa4HEAxaj+tpWyr4reBX&#13;
+Z7P++2efOSsuEyEnbLQHz5hPljoteI/CCEGoYWM/WuiOLWEgsSEyYGsdpOvNodlLhxY6Klg+PMcJ&#13;
+idBdI0ovgdpdU9gU7ksGKn6re7ca58SJWhB1cb2idPN0vsKYObmkK5d8bG8RzDpMC+RdAUvO3pU4&#13;
+5ufyGHNx023os1Q9fjR+jgYacOVbqY7holRlnM/b0GiGalK5b09IyxBta5IGHvKGZMcKXNXJu/bw&#13;
+NQ47QKlBSxjzLNzFeisEaDqv588NKxZIqCHXdQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_4a1d31a8-1b0d-4b97-a535-1c99960df828" Target="#_bb379029-1aba-4976-b3e4-add894e8505f"><Timestamp>2026-12-24 08:45:15</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

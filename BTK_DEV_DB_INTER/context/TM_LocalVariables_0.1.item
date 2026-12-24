@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ContextType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:xmi="http://www.omg.org/XMI" confirmationNeeded="false" hide="false" name="Default" xmi:id="_msdwYHfiEe6sxNeOCipEIA" xmi:version="2.0">
+  <contextParameter comment="" name="QueriesFolder" prompt="QueriesFolder?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:/BTK/queries" xmi:id="_mse-gHfiEe6sxNeOCipEIA"/>
+  <contextParameter comment="" name="QueriesFolderTypeLoad" prompt="QueriesFolderTypeLoad?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_mse-gXfiEe6sxNeOCipEIA"/>
+  <contextParameter comment="" name="ParamFolder" prompt="ParamFolder?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:/BTK/" xmi:id="_kA8-EIOjEe6EDYU5tqljEA"/>
+  <contextParameter comment="" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_gKSgIInmEe6EDYU5tqljEA"/>
+  <contextParameter comment="" name="ParamFile" prompt="ParamFile?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Table de paramétrage.txt" xmi:id="_T3fVALfiEe-MedmLw7qpLg"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_095a4629-ee04-42fa-be49-cd7cee3c88fe"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>X6CvVoxlFfOOprCMj+FFAAVXyhKUz5lmvsYtmiFjEVTAzEjqL1wJzYRVx5J1v6E6FUBV87ASFjWJ&#13;
+Va7+YBbrvg==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_bb659675-f3a8-4466-8e26-7ad20ba03c96"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>mZImplp/l00TpKucleVSvz+OAB9w8idF3xvSvMNOTakcFOMoW5ea3ME2fTPpJT/xvd5vNyes4rND&#13;
+zwdGHs7xLw==</DigestValue></Reference></SignedInfo><SignatureValue>kvXaCCKnq8mzqZTLi391573ba+E1TpJaWkZXKsmpBQwylEIfxvHs9qMQ56H+Uq0+KPI/gegwl9au&#13;
+jiD6nbl+KndH+Cg3H+70T/tlHFIC6iwwj26jACnBLKS5WnPkw4Rb6sp5g4MnyF/hswiBFxdeyd58&#13;
+s/qerMrrbDbDahMAilgNlXyfLCa4/8KQgvyDeXMJoqIWzlegWvHMxjYtcXKNFZ9pWgFU0DsXFphq&#13;
+D6g8xkGHA2jsikvv0nh64wgeDbOuWtePqZGSHLbb5SpVaMR2tHpH0Jovg7FySe9q4oUc1iFho6tm&#13;
+8kVkRC92u3qGwxgOM6NXoqgnEr2jDKUpZCqLYg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_bb659675-f3a8-4466-8e26-7ad20ba03c96" Target="#_095a4629-ee04-42fa-be49-cd7cee3c88fe"><Timestamp>2026-12-24 08:44:53</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ContextType>

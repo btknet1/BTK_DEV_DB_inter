@@ -1,0 +1,60 @@
+package routines;
+
+
+public class NameFormatter {
+
+	public static String formatName(String name) {
+
+	    if (name == null) {
+	        return null;
+	    }
+
+	    name = name.trim().replaceAll("\\s+", " ");
+
+	    if (name.isEmpty()) {
+	        return "";
+	    }
+
+	    String[] parts = name.split(" ");
+
+	    // Cas normal : ISLEM BARHOUMI -> Islem BARHOUMI
+	    if (parts.length < 3 || !parts[1].equalsIgnoreCase("EL")) {
+
+	        StringBuilder result = new StringBuilder();
+
+	        result.append(
+	            parts[0].substring(0, 1).toUpperCase()
+	            + parts[0].substring(1).toLowerCase()
+	        );
+
+	        for (int i = 1; i < parts.length; i++) {
+	            result.append(" ");
+	            result.append(parts[i].toUpperCase());
+	        }
+
+	        return result.toString();
+	    }
+
+	    // Cas exceptionnel :
+	    // BAHJA EL ASMER -> EL ASMER BAHJA
+	    // BASMA EL AOUINI -> EL AOUINI BASMA
+
+	    StringBuilder result = new StringBuilder();
+
+	    // EL + Nom
+	    for (int i = 1; i < parts.length; i++) {
+
+	        if (i > 1) {
+	            result.append(" ");
+	        }
+
+	        result.append(parts[i].toUpperCase());
+	    }
+
+	    // Prénom en dernier
+	    result.append(" ");
+	    result.append(parts[0].toUpperCase());
+
+	    return result.toString();
+	}
+}

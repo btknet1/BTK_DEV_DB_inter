@@ -1,0 +1,79 @@
+{
+  "itemId" : "_xQVoIPRYEe-f-JKgbvE54Q",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_bYnEscN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_bYnEssN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_bYnEs8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_bYnEtMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_bYnEtcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_bYnEtsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_bYnEt8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qqcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qqsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qq8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qrMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qrcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_py_qrsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qr8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_bYa3cMN1Ee-SIsx_MMkrZA",
+    "parameterList" : [ {
+      "id" : "_py_qocN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Schema"
+    }, {
+      "id" : "_py_qosN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Port"
+    }, {
+      "id" : "_py_qo8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_AdditionalParams"
+    }, {
+      "id" : "_py_qpMN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Server"
+    }, {
+      "id" : "_py_qpcN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_ServiceName"
+    }, {
+      "id" : "_py_qpsN1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Password"
+    }, {
+      "id" : "_py_qp8N1Ee-SIsx_MMkrZA",
+      "name" : "connection_BtkODS_Login"
+    } ]
+  } ]
+}
